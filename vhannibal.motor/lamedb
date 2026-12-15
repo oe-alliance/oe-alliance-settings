@@ -51,9 +51,6 @@ transponders
 02ee0000:1000:2000
 	s 12318000:2500000:0:5:750:2:0
 /
-02c1b0db:0003:ffff
-	s 12507000:2222000:1:3:705:2:0:1:2:0:2
-/
 02c1b0ec:0001:0001
 	s 12524000:1600000:1:4:705:2:0:1:2:0:2
 /
@@ -71,12 +68,6 @@ transponders
 /
 02c1b11f:0001:ffff
 	s 12575000:1500000:1:3:705:2:0:1:2:0:2
-/
-02c1b121:0001:0001
-	s 12577000:1500000:1:3:705:2:0:1:0:0:2
-/
-02c1b123:0000:0000
-	s 12579000:1600000:1:4:705:2:0:1:2:0:2
 /
 02c1b18a:0001:0001
 	s 12682000:16046000:1:1:705:2:0:1:1:0:2
@@ -943,7 +934,7 @@ transponders
 	s 12266000:29900000:0:3:235:2:0:1:2:0:2
 /
 00eb0000:0c9e:0003
-	s 12285000:30000000:1:2:235:2:0:1:2:0:2:0:0:1
+	s 12285000:30000000:1:2:235:2:0:1:2:0:2:-1:1:1
 /
 00eb0000:0c9f:0003
 	s 12304000:30000000:0:3:235:2:0:1:2:0:2
@@ -1833,11 +1824,11 @@ transponders
 00460000:1000:2000
 	s 11667000:3780000:1:8:70:2:0:1:1:0:2
 /
+00462a0a:0001:ffff
+	s 10762000:30000000:0:3:70:2:0:1:2:0:2
+/
 00462d5c:1000:2000
 	s 11612000:1480000:0:1:70:2:0:1:1:0:2
-/
-0046aa0a:0001:ffff
-	s 10762000:30000000:1:3:70:2:0:1:2:0:2
 /
 0046ab4b:0001:ffff
 	s 11083000:2500000:1:4:70:1:0:1:2:2:1
@@ -3606,7 +3597,7 @@ p:Harmonic
 BRIDGE DELUXE
 p:Harmonic
 0024:03200000:0014:1113:1:0
-BRIDGE ETHNO
+BRIDGE LIVE
 p:Harmonic
 000a:03200000:0014:1113:2:0
 Novoe Radio
@@ -3779,9 +3770,6 @@ p:BFBS
 0001:02ee0000:1000:2000:1:0
 tv-k
 p:Harmonic,c:050001
-0002:02c1b0db:0003:ffff:1:0
-TV-001
-p:ENCODER
 0100:02c1b0ec:0001:0001:1:0
 Al Anwar 2
 p:,c:050001
@@ -3800,12 +3788,6 @@ p:DTVI
 00cb:02c1b11f:0001:ffff:1:0
 THA_THE
 p:TandbergTV
-0001:02c1b121:0001:0001:1:0
-Thaqalayn
-p:THAQALAYN
-0001:02c1b123:0000:0000:1:0
-Al Noujba
-p:,c:050001
 0001:02c1b18a:0001:0001:25:0
 MTA1-HD
 p:MTA INT.,c:050001
@@ -6565,13 +6547,13 @@ LOVE SONGS
 p:Digital Platform,c:050001
 4216:01a40000:a929:002a:2:0
 IN LOVE
-p:Digital Platform,c:050001
+p:Digital Platform
 4217:01a40000:a929:002a:2:0
 90'S HITS
-p:Digital Platform,c:050001
+p:Digital Platform
 4218:01a40000:a929:002a:2:0
 80'S HITS
-p:Digital Platform,c:050001
+p:Digital Platform
 4219:01a40000:a929:002a:2:0
 PARTY
 p:Digital Platform
@@ -6676,7 +6658,7 @@ CGTN DOCUMENTARY HD
 p:Digital Platform
 423a:01a40000:a929:002a:17:0
 ŞÖMİNE KEYFİ
-p:Digital Platform
+p:Digital Platform,c:050001
 420e:01a40000:a929:002a:31:0
 DIGITURK 4K
 p:Digital Platform,c:050007
@@ -8698,7 +8680,7 @@ France 24
 p:Bulsatcom,c:050001
 0024:01860000:0002:0001:22:0
 24 Kitchen
-p:Bulsatcom,c:050001,c:150335
+p:Bulsatcom,c:050001
 0025:01860000:0002:0001:22:0
 History Channel
 p:Bulsatcom,c:050001
@@ -8752,25 +8734,25 @@ Viasat True Crime
 p:Bulsatcom,c:050001
 00e0:01860000:0002:0001:22:0
 Arena Comedy
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e1:01860000:0002:0001:22:0
 Arena Life
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e2:01860000:0002:0001:22:0
 The Voice
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e3:01860000:0002:0001:22:0
 FEN TV
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e4:01860000:0002:0001:22:0
 Balkanika
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e5:01860000:0002:0001:22:0
 Planeta Folk
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e6:01860000:0002:0001:22:0
 Folklor TV
-p:Bulsatcom
+p:Bulsatcom,c:050001
 00e7:01860000:0002:0001:22:0
 Fen Folk TV
 p:Bulsatcom
@@ -9529,13 +9511,16 @@ Max Sport 2 HD
 p:A1 BG,c:050007
 0067:01860000:00b1:039e:31:0
 CTC
-p:A1 BG,c:050007
+p:A1 BG,c:050007,c:150516
 0068:01860000:00b1:039e:31:0
 Mate Kitchen
 p:A1 BG,c:050007
 0069:01860000:00b1:039e:31:0
 BNT 3 HD
 p:A1 BG,c:050007
+006a:01860000:00b1:039e:31:0
+Detskii Mir/Teleclub
+p:A1 BG
 006b:01860000:00b1:039e:31:0
 Code Fashion
 p:A1 BG,c:050007
@@ -9553,31 +9538,31 @@ Nova TV HD
 p:A1 BG,c:050007
 0070:01860000:00b1:039e:31:0
 Max Sport 3 HD
-p:A1 BG
+p:A1 BG,c:050007
 0071:01860000:00b1:039e:31:0
 Diema HD
-p:A1 BG
+p:A1 BG,c:050007
 0072:01860000:00b1:039e:31:0
 MAX Sport 4 HD
-p:A1 BG
+p:A1 BG,c:050007
 0073:01860000:00b1:039e:31:0
 Eurosport 1
-p:A1 BG
+p:A1 BG,c:050007
 0074:01860000:00b1:039e:31:0
 CINE TV PLUS
-p:A1 BG
+p:A1 BG,c:050007
 0075:01860000:00b1:039e:31:0
 Bloomberg TV Bulgaria
-p:A1 BG
+p:A1 BG,c:050007
 0076:01860000:00b1:039e:31:0
 BNT 4
-p:A1 BG
+p:A1 BG,c:050007
 0077:01860000:00b1:039e:31:0
 Box TV
-p:A1 BG
+p:A1 BG,c:050007
 0078:01860000:00b1:039e:31:0
 bTV Cinema HD
-p:A1 BG
+p:A1 BG,c:050007
 0079:01860000:00b1:039e:31:0
 bTV Comedy HD
 p:A1 BG
@@ -9634,7 +9619,7 @@ Nickelodeon
 p:A1 BG
 008b:01860000:00b1:039e:31:0
 XY Plus
-p:A1 BG
+p:A1 BG,c:050007,c:151326
 008c:01860000:00b1:039e:31:0
 Planeta Folk
 p:A1 BG
@@ -10477,40 +10462,40 @@ EQUtv
 p:EPIQA,c:050001
 03e9:01680000:0037:0001:1:0
 FOX CIS
-p:
+p:,c:050001,c:15085f
 03ea:01680000:0037:0001:1:0
 FOX HD CIS
-p:
+p:,c:050001
 03eb:01680000:0037:0001:1:0
 FOX Life CIS
-p:
+p:,c:050001
 03ec:01680000:0037:0001:1:0
 FOX Life HD CIS
-p:
+p:,c:050001
 03ed:01680000:0037:0001:1:0
 National Geographic CIS
-p:
+p:,c:050001
 03ee:01680000:0037:0001:1:0
 National Geographic HD CIS
-p:
+p:,c:050001
 03ef:01680000:0037:0001:1:0
 National Geographic WILD SD CIS
-p:
+p:,c:050001
 03f0:01680000:0037:0001:1:0
 National Geographic WILD HD CIS
-p:
+p:,c:050001
 12c3:01680000:0037:0001:25:0
 1 ARKHI
 p:
 0069:01680000:00f5:0001:1:0
 NG HD Greece
-p:,c:050001
+p:
 0078:01680000:00f5:0001:1:0
 God Stands TV
-p:Vivacom
+p:Vivacom,c:050001,c:1508ad
 006b:01680000:00f5:0001:22:0
 Disney Channel
-p:,c:050001
+p:
 0072:01680000:00f5:0001:22:0
 STAR Movies Slovenia SD
 p:Overon
@@ -10531,25 +10516,25 @@ p:Overon
 p:Overon
 0065:01680000:00f5:0001:25:0
 BabyTV_HD
-p:,c:050001
+p:
 0067:01680000:00f5:0001:25:0
 FX Greece HD
-p:Overon,c:050001
+p:Overon
 0068:01680000:00f5:0001:25:0
 FX Life Greece HD
-p:Overon,c:050001
+p:Overon
 006a:01680000:00f5:0001:25:0
 Disney Junior
-p:,c:050001
+p:
 0004:01680000:0001:0539:2:0
 Al-Husanya Radio
-p:KSCG
+p:KSCG,c:050001
 0001:01680000:0001:0539:25:0
 Karbala TV
 p:kSCG,c:050001
 0002:01680000:0001:0539:25:0
 Quran TV
-p:KSCG
+p:KSCG,c:050001
 0005:01680000:0001:0539:25:0
 Karbala Documentary
 p:KSCG,c:050001
@@ -10558,7 +10543,7 @@ SNG A
 p:TV-Provider,c:050001
 0001:01682d4f:0001:0001:1:0
 ALYAUM TV
-p:SYR
+p:SYR,c:050001
 0001:0168ab62:0001:0001:25:0
 Service 01
 p:Vislink,c:050001
@@ -10714,10 +10699,10 @@ SkySp News HD
 p:BSkyB,c:050001
 0f56:011a0000:07e0:0002:25:0
 SkySp Golf HD
-p:BSkyB
+p:BSkyB,c:050001
 0f63:011a0000:07e0:0002:25:0
 SkySp F'ball HD
-p:BSkyB
+p:BSkyB,c:050001
 17a4:011a0000:07e0:0002:25:0
 Sky News HD
 p:BSkyB
@@ -10726,7 +10711,7 @@ Sky Nature HD
 p:BSkyB
 0fc9:011a0000:07e0:0002:25:0
 SkySp PL HD
-p:BSkyB
+p:BSkyB,c:050001
 0eda:011a0000:07e0:0002:25:0
 SkySpMainEvHD
 p:BSkyB,c:050001
@@ -10801,10 +10786,10 @@ Disc.Turbo+1
 p:BSkyB,c:050001
 ccec:011a0000:07e1:0002:1:0
 Discovery
-p:BSkyB
+p:BSkyB,c:050001
 ccf1:011a0000:07e1:0002:1:0
 ID
-p:BSkyB
+p:BSkyB,c:050001
 ccfa:011a0000:07e1:0002:1:0
 Food Netwrk+1
 p:BSkyB
@@ -10906,7 +10891,7 @@ STV HD
 p:BSkyB
 1418:011a0000:07e5:0002:25:0
 Sky Comedy HD
-p:BSkyB
+p:BSkyB,c:050001
 0f26:011a0000:07e5:0002:25:0
 SkySpCricket HD
 p:BSkyB,c:050001
@@ -10942,7 +10927,7 @@ SkySp DartsHD
 p:BSkyB,c:050001
 0ffc:011a0000:07e5:0002:25:0
 SkySp Mix HD
-p:BSkyB
+p:BSkyB,c:050001
 620d:011a0000:07e6:0002:1:0
 U&Gold+1
 p:BSkyB
@@ -11062,7 +11047,7 @@ RTÉ KIDSjr
 p:BSkyB,c:050001
 1489:011a0000:07e7:0002:1:0
 Oireachtas TV
-p:BSkyB
+p:BSkyB,c:050001
 1a98:011a0000:07e7:0002:1:0
 RTÉ One+1
 p:BSkyB
@@ -11161,13 +11146,13 @@ Sky One HD
 p:BSkyB,c:050001
 1518:011a0000:07e9:0002:25:0
 Sky One HD
-p:BSkyB,c:050001
+p:BSkyB
 1524:011a0000:07e9:0002:25:0
 Premier 1 HD
-p:BSkyB,c:050001
+p:BSkyB
 1526:011a0000:07e9:0002:25:0
 Premier 2 HD
-p:BSkyB,c:050001
+p:BSkyB
 143f:011a0000:07e9:0002:25:0
 Disney Jr HD
 p:BSkyB,c:050001
@@ -11191,7 +11176,7 @@ LFCTV HD
 p:BSkyB
 14f2:011a0000:07e9:0002:25:0
 SkySp Tennis HD
-p:BSkyB,c:050001
+p:BSkyB
 1f50:011a0000:07e9:0002:130:0
 BT PPV 2 ROI VCID
 p:BSkyB
@@ -11269,7 +11254,7 @@ My Account
 p:BSkyB
 232a:011a0000:07ec:0002:31:0
 Ultra HD
-p:BSkyB
+p:BSkyB,c:050007
 2331:011a0000:07ec:0002:31:0
 U2MON
 p:BSkyB,c:050007
@@ -11278,7 +11263,7 @@ Ultra HD
 p:BSkyB
 265d:011a0000:07ec:0002:31:0
 Ultra HD
-p:BSkyB
+p:BSkyB,c:050007
 265e:011a0000:07ec:0002:31:0
 Ultra HD
 p:BSkyB
@@ -11355,17 +11340,17 @@ p:BSkyB,c:050001
 Disney+CineHD
 p:BSkyB,c:050001
 177e:011a0000:07ee:0002:25:0
-Sky Fast HD
+Sky Action HD
 p:BSkyB,c:050001
 1782:011a0000:07ee:0002:25:0
-SkyJumanjiHD
+Sky Family HD
 p:BSkyB,c:050001
 1784:011a0000:07ee:0002:25:0
 Sky Christmas HD
 p:BSkyB,c:050001
 1785:011a0000:07ee:0002:25:0
 SkyPremiereHD
-p:BSkyB,c:050001
+p:BSkyB
 1791:011a0000:07ee:0002:25:0
 SkyAnimationHD
 p:BSkyB
@@ -11386,10 +11371,10 @@ Sky Comedy HD
 p:BSkyB,c:050001
 264a:011a0000:07f0:0002:31:0
 SkySpDartsUHD
-p:BSkyB,c:050007
+p:BSkyB
 2654:011a0000:07f0:0002:31:0
 SkySpDartsUHD
-p:BSkyB,c:050007
+p:BSkyB
 1465:011a0000:07f0:0002:31:0
 5221
 p:BSkyB,c:050007
@@ -11710,7 +11695,7 @@ Sky History
 p:BSkyB,c:050001
 c4c6:011a0000:0811:0002:1:0
 MysteryX
-p:BSkyB
+p:BSkyB,c:050001
 c4c9:011a0000:0811:0002:1:0
 Crime+Inv
 p:BSkyB
@@ -11749,16 +11734,16 @@ Sky HistoryHD
 p:BSkyB,c:050001
 c526:011a0000:0813:0002:25:0
 Crime+Inv HD
-p:BSkyB
+p:BSkyB,c:050001
 c527:011a0000:0813:0002:25:0
 SkySp Racing HD
-p:BSkyB
+p:BSkyB,c:050001
 c528:011a0000:0813:0002:25:0
 SkySp Racing HD
-p:BSkyB
+p:BSkyB,c:050001
 c52b:011a0000:0813:0002:25:0
 Zee TV HD
-p:BSkyB
+p:BSkyB,c:050001
 c785:011a0000:0815:0002:1:0
 MTV
 p:BSkyB,c:050001
@@ -11773,22 +11758,22 @@ ComedyCentral
 p:BSkyB,c:050001
 c78d:011a0000:0815:0002:1:0
 Nickelodeon+1
-p:BSkyB
+p:BSkyB,c:050001
 c78e:011a0000:0815:0002:1:0
 ComedyXtra
-p:BSkyB
+p:BSkyB,c:050001
 c790:011a0000:0815:0002:1:0
 Nick Jr.
-p:BSkyB
+p:BSkyB,c:050001
 c792:011a0000:0815:0002:1:0
 Nick Jr+1
-p:BSkyB
+p:BSkyB,c:050001
 c793:011a0000:0815:0002:1:0
 Nickelodeon
-p:BSkyB
+p:BSkyB,c:050001
 c794:011a0000:0815:0002:1:0
 Nick Jr. Too
-p:BSkyB
+p:BSkyB,c:050001
 571d:011a0000:082b:0002:1:0
 QVC Christmas
 p:BSkyB
@@ -11821,7 +11806,7 @@ GOD Channel
 p:BSkyB,c:050001
 d871:011a0000:082c:0002:1:0
 revelation
-p:BSkyB
+p:BSkyB,c:050001
 d86b:011a0000:082c:0002:25:0
 PCNE Chinese HD
 p:BSkyB,c:050001
@@ -12007,13 +11992,13 @@ TNTSports3 HD
 p:BSkyB,c:050001
 c5f9:011a0000:0831:0002:25:0
 TNTSports3 HD
-p:BSkyB,c:050001
+p:BSkyB
 c5fa:011a0000:0831:0002:25:0
 50682
-p:BSkyB,c:050001
+p:BSkyB
 c5fb:011a0000:0831:0002:25:0
 50683
-p:BSkyB,c:050001
+p:BSkyB
 c5fd:011a0000:0831:0002:25:0
 TNTSBoxOff2HD
 p:BSkyB
@@ -13855,61 +13840,64 @@ RADIO 2M
 p:SOREAD 2M
 0015:01040000:146f:02be:1:0
 Endownment TV
-p:HenMax
+p:HenMax,c:050001
 0016:01040000:146f:02be:1:0
 Mothers TV
-p:
+p:,c:050001
+0017:01040000:146f:02be:1:0
+Star Plus TV
+p:Henmax,c:050001
 0018:01040000:146f:02be:1:0
 Newday TV
-p:HenMax
+p:HenMax,c:050001
 0019:01040000:146f:02be:1:0
 Future TV
-p:HenMax
+p:HenMax,c:050001
 001a:01040000:146f:02be:1:0
 Atenpong TV
-p:FFmpeg
+p:FFmpeg,c:050001,c:150cbe
 001b:01040000:146f:02be:1:0
 Seco TV
-p:HenMax
+p:HenMax,c:050001
 001c:01040000:146f:02be:1:0
 Amuzu TV plus
-p:HenMax
+p:HenMax,c:050001
 001d:01040000:146f:02be:1:0
 TEVAH TV
-p:
+p:,c:050001
 001e:01040000:146f:02be:1:0
 Prime7 TV
-p:HenMax
+p:HenMax,c:050001,c:150ce6
 001f:01040000:146f:02be:1:0
 Al Karma ME1
-p:ViewMedia
+p:ViewMedia,c:050001
 0020:01040000:146f:02be:1:0
 ED TV
-p:Henmax
+p:Henmax,c:050001,c:150cfa
 0021:01040000:146f:02be:1:0
 OFF TV
-p:
+p:,c:050001,c:150d04
 0023:01040000:146f:02be:1:0
 Divine City TV
-p:Henmax
+p:Henmax,c:050001,c:150d18
 0024:01040000:146f:02be:1:0
 Zaa TV
-p:
+p:,c:050001
 0025:01040000:146f:02be:1:0
 NTV
-p:
+p:,c:050001
 0026:01040000:146f:02be:1:0
 Chairman TV
-p:FFmpeg
+p:FFmpeg,c:050001,c:150d36
 0027:01040000:146f:02be:1:0
 AP TV
-p:
+p:,c:050001
 0028:01040000:146f:02be:1:0
 Rahma TV
-p:Custom
+p:Custom,c:050001,c:150d4a
 0029:01040000:146f:02be:1:0
 Bryt TV
-p:HenMax
+p:HenMax,c:050001
 002b:01040000:146f:02be:1:0
 Manso TV
 p:HenMax
@@ -14434,7 +14422,7 @@ Rotana Clip HD
 p:Nilesat
 006b:01042e8f:0000:ffff:22:0
 thmanyah.1
-p:Asharq Bloomberg
+p:Asharq Bloomberg,c:050001
 006c:01042e8f:0000:ffff:22:0
 thmanyah.2
 p:Asharq Bloomberg
@@ -14857,22 +14845,22 @@ HirTV
 p:M7 Group,c:050001
 17e5:00eb0000:0c82:0003:22:0
 M1
-p:M7 Group,c:050001
+p:M7 Group
 17e6:00eb0000:0c82:0003:22:0
 M2 / Petofi
-p:M7 Group,c:050001
+p:M7 Group
 17e7:00eb0000:0c82:0003:22:0
 M4
-p:M7 Group,c:050001
+p:M7 Group
 17e8:00eb0000:0c82:0003:22:0
 RTL
-p:M7 Group,c:050001
+p:M7 Group
 17e9:00eb0000:0c82:0003:22:0
 TV2
-p:M7 Group,c:050001
+p:M7 Group
 17ea:00eb0000:0c82:0003:22:0
 FIGHTBOX
-p:M7 Group,c:050001
+p:M7 Group
 17eb:00eb0000:0c82:0003:22:0
 Story 4 CZ
 p:M7 Group
@@ -14902,16 +14890,16 @@ Vixen HD
 p:M7 Group,c:050001
 1c10:00eb0000:0c88:0003:22:0
 Duna World / M4 Sport+
-p:M7 Group,c:050001
+p:M7 Group
 1c15:00eb0000:0c88:0003:22:0
 Film+ Hungary
-p:M7 Group,c:050001
+p:M7 Group
 1c16:00eb0000:0c88:0003:22:0
 Duna SD
-p:M7 Group,c:050001
+p:M7 Group
 1c17:00eb0000:0c88:0003:22:0
 Cool
-p:M7 Group,c:050001
+p:M7 Group
 1b92:00eb0000:0c88:0003:22:0
 RTL Z
 p:M7 Group,c:050001
@@ -14923,10 +14911,10 @@ Crime+Investigation
 p:M7 Group,c:050001
 1c0c:00eb0000:0c88:0003:25:0
 Penthouse Gold CZ
-p:M7 Group,c:050001
+p:M7 Group
 1c0d:00eb0000:0c88:0003:25:0
 Penthouse Reality TV CZ
-p:M7 Group,c:050001
+p:M7 Group
 1b6c:00eb0000:0c88:0003:25:0
 RTL4 HD
 p:M7 Group,c:050001
@@ -14956,10 +14944,10 @@ Nautical HD
 p:M7 Group,c:050001
 1bfe:00eb0000:0c88:0003:25:0
 Penthouse Gold
-p:M7 Group,c:050001
+p:M7 Group
 1bff:00eb0000:0c88:0003:25:0
 Penthouse Reality TV
-p:M7 Group,c:050001
+p:M7 Group
 4e20:00eb0000:0c8b:0003:1:0
 mSAT Info
 p:Telekom Srbija,c:050001
@@ -14977,22 +14965,22 @@ RTS Život
 p:Telekom Srbija,c:050001
 4e7b:00eb0000:0c8b:0003:1:0
 RTS Drama
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e7c:00eb0000:0c8b:0003:1:0
 RTS Kolo
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e7d:00eb0000:0c8b:0003:1:0
 RTS Trezor
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e7e:00eb0000:0c8b:0003:1:0
 RTS Muzika
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e7f:00eb0000:0c8b:0003:1:0
 RTS Poletarac
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e82:00eb0000:0c8b:0003:1:0
 RTS 3 HD
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4ea3:00eb0000:0c8b:0003:1:0
 Dox TV
 p:Telekom Srbija
@@ -15046,7 +15034,7 @@ Agro TV HD
 p:Telekom Srbija,c:050001
 4e83:00eb0000:0c8b:0003:25:0
 RTS Svet HD
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 3701:00eb0000:0c8c:0003:22:0
 JOJ Svet CZ
 p:M7 Group
@@ -15121,10 +15109,10 @@ Galaxy4
 p:M7 Group,c:050001
 3720:00eb0000:0c8e:0003:22:0
 Markiza International
-p:M7 Group,c:050001
+p:M7 Group
 3721:00eb0000:0c8e:0003:22:0
 Nova Krimi
-p:M7 Group,c:050001
+p:M7 Group
 3723:00eb0000:0c8e:0003:22:0
 Nova Lady
 p:M7 Group
@@ -15139,7 +15127,7 @@ Nova Sport 2 HD
 p:M7 Group,c:050001
 3722:00eb0000:0c8e:0003:25:0
 Nova Fun HD
-p:M7 Group,c:050001
+p:M7 Group
 3724:00eb0000:0c8e:0003:25:0
 Kanal1 Xtra
 p:M7 Group
@@ -15172,7 +15160,7 @@ LALA TV
 p:M7 Group,c:050001
 3c2b:00eb0000:0c90:0003:22:0
 Markiza Klasik
-p:M7 Group,c:050001
+p:M7 Group
 3c2f:00eb0000:0c90:0003:22:0
 Viasat Explore
 p:M7 Group
@@ -15232,7 +15220,7 @@ JOJ Family
 p:M7 Group,c:050001
 335a:00eb0000:0c93:0003:22:0
 CS History
-p:M7 Group,c:050001
+p:M7 Group
 334b:00eb0000:0c93:0003:25:0
 Sport 1 SK HD
 p:M7 Group,c:050001
@@ -15244,7 +15232,7 @@ JOJ KRIMI
 p:M7 Group,c:050001
 3359:00eb0000:0c93:0003:25:0
 JOJ Cinema HD
-p:M7 Group,c:050001
+p:M7 Group
 335b:00eb0000:0c93:0003:25:0
 Seznam.cz HD
 p:M7 Group
@@ -15403,13 +15391,13 @@ RTL GOLD.
 p:M7 Group
 5273:00eb0000:0c96:0003:22:0
 History NL
-p:M7 Group
+p:M7 Group,c:050001
 5276:00eb0000:0c96:0003:22:0
 VTM Gold
-p:M7 Group
+p:M7 Group,c:050001
 5278:00eb0000:0c96:0003:22:0
 Ketnet
-p:M7 Group
+p:M7 Group,c:050001
 527c:00eb0000:0c96:0003:22:0
 VTM XMAS
 p:M7 Group
@@ -15448,7 +15436,7 @@ Ment 55
 p:M7 Group,c:050001
 51da:00eb0000:0c96:0003:22:0
 Eclips TV
-p:M7 Group
+p:M7 Group,c:050001
 52ed:00eb0000:0c96:0003:22:0
 Sport 10
 p:M7 Group
@@ -15466,13 +15454,13 @@ SBS9
 p:M7 Group,c:050001
 51db:00eb0000:0c96:0003:25:0
 Film1 Premiere HD
-p:M7 Group
+p:M7 Group,c:050001
 51e0:00eb0000:0c96:0003:25:0
 Ziggo Sport 1
-p:M7 Group
+p:M7 Group,c:050001
 51e5:00eb0000:0c96:0003:25:0
 NGC HD
-p:M7 Group
+p:M7 Group,c:050001
 189d:00eb0000:0c97:0003:22:0
 Test 1
 p:,c:050001
@@ -15508,13 +15496,13 @@ Test 11
 p:,c:050001
 18a8:00eb0000:0c97:0003:22:0
 Test 12
-p:
+p:,c:050001
 18a9:00eb0000:0c97:0003:22:0
 Test 13
-p:
+p:,c:050001
 18aa:00eb0000:0c97:0003:22:0
 Test 14
-p:
+p:,c:050001
 18ab:00eb0000:0c97:0003:22:0
 Test 15
 p:
@@ -15526,7 +15514,7 @@ SES_LCN2
 p:SES ASTRA
 1469:00eb0000:0c98:0003:1:0
 Chamber TV HD
-p:SES ASTRA,c:050001
+p:SES ASTRA
 1478:00eb0000:0c98:0003:1:0
 RTL Tele Letzebuerg 23.5
 p:SES ASTRA
@@ -15586,19 +15574,19 @@ BNR Nieuwsradio
 p:M7 Group
 523f:00eb0000:0c99:0003:22:0
 24Kitchen
-p:M7 Group,c:050001
+p:M7 Group
 524d:00eb0000:0c99:0003:22:0
 Omrop Fryslan Televisie
-p:M7 Group,c:050001
+p:M7 Group
 524f:00eb0000:0c99:0003:22:0
 TV Drenthe
-p:M7 Group,c:050001
+p:M7 Group
 5250:00eb0000:0c99:0003:22:0
 TV Gelderland
-p:M7 Group,c:050001
+p:M7 Group
 5252:00eb0000:0c99:0003:22:0
 Oost
-p:M7 Group,c:050001
+p:M7 Group
 5265:00eb0000:0c99:0003:22:0
 TV Noord
 p:M7 Group
@@ -15625,10 +15613,10 @@ Story 4.
 p:M7 Group
 52b7:00eb0000:0c99:0003:22:0
 RTL HAROM.
-p:M7 Group,c:050001
+p:M7 Group
 52b8:00eb0000:0c99:0003:22:0
 RTL KETTO.
-p:M7 Group,c:050001
+p:M7 Group
 521c:00eb0000:0c99:0003:25:0
 NET5 HD
 p:M7 Group,c:050001
@@ -15637,16 +15625,16 @@ VRT 1
 p:M7 Group,c:050001
 5225:00eb0000:0c99:0003:25:0
 NPO1 HD
-p:M7 Group,c:050001
+p:M7 Group
 5226:00eb0000:0c99:0003:25:0
 VRT Canvas HD
-p:M7 Group,c:050001
+p:M7 Group
 522b:00eb0000:0c99:0003:25:0
 Veronica / Disney Jr.
-p:M7 Group,c:050001
+p:M7 Group
 5230:00eb0000:0c99:0003:25:0
 NPO3 HD
-p:M7 Group,c:050001
+p:M7 Group
 52b0:00eb0000:0c99:0003:25:0
 BBC NL
 p:M7 Group
@@ -15706,10 +15694,10 @@ DIVA
 p:Telekom Srbija,c:050001
 4e72:00eb0000:0c9c:0003:1:0
 Kuvo TV
-p:Telekom Srbija
+p:Telekom Srbija,c:050001
 4e89:00eb0000:0c9c:0003:1:0
 TV Hram
-p:Telekom Srbija
+p:Telekom Srbija,c:050001
 4e95:00eb0000:0c9c:0003:1:0
 TLC
 p:Telekom Srbija
@@ -15904,13 +15892,13 @@ DaVinci
 p:Telekom Srbija,c:050001
 4e74:00eb0000:0c9f:0003:1:0
 Pink World Cinema
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e76:00eb0000:0c9f:0003:1:0
 Prva World
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e93:00eb0000:0c9f:0003:1:0
 Cartoon Network
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e94:00eb0000:0c9f:0003:1:0
 History
 p:Telekom Srbija
@@ -15943,7 +15931,7 @@ Viasat Kino
 p:Telekom Srbija
 4ed3:00eb0000:0c9f:0003:1:0
 Vision plus
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4ed7:00eb0000:0c9f:0003:1:0
 TimlessDiziChannel
 p:Telekom Srbija
@@ -16054,10 +16042,10 @@ CT 2 HD
 p:CESKA TELEVIZE,c:050001
 1f43:00eb0000:0ca1:0003:25:0
 CT 24 HD
-p:CESKA TELEVIZE
+p:CESKA TELEVIZE,c:050001
 1f44:00eb0000:0ca1:0003:25:0
 CT sport HD
-p:CESKA TELEVIZE
+p:CESKA TELEVIZE,c:050001
 1f45:00eb0000:0ca1:0003:25:0
 CT :D/art HD
 p:CESKA TELEVIZE
@@ -16234,10 +16222,10 @@ RTRS Plus
 p:Telekom Srbija,c:050001
 4e98:00eb0000:0ca4:0003:1:0
 Discovery Channel
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e99:00eb0000:0ca4:0003:1:0
 BBC Earth
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e9b:00eb0000:0ca4:0003:1:0
 National Geographic
 p:Telekom Srbija
@@ -16402,13 +16390,13 @@ Kurir TV
 p:Telekom Srbija,c:050001
 4e56:00eb0000:0ca5:0003:1:0
 Balkan Trip
-p:Telekom Srbija
+p:Telekom Srbija,c:050001
 4e60:00eb0000:0ca5:0003:1:0
 Toxic
-p:
+p:,c:050001
 4e6b:00eb0000:0ca5:0003:1:0
 Arena Fight
-p:Telekom Srbija
+p:Telekom Srbija,c:050001
 4eca:00eb0000:0ca5:0003:1:0
 Arena Premium 3
 p:Telekom Srbija
@@ -16456,16 +16444,16 @@ HGTV
 p:Telekom Srbija,c:050001
 4f25:00eb0000:0ca6:0003:1:0
 MRT 1
-p:,c:050001
+p:
 4f27:00eb0000:0ca6:0003:1:0
 MRT 2
-p:,c:050001
+p:
 4f28:00eb0000:0ca6:0003:1:0
 MRT 3
-p:,c:050001
+p:
 4f29:00eb0000:0ca6:0003:1:0
 MRT 4
-p:,c:050001
+p:
 4f2a:00eb0000:0ca6:0003:1:0
 MRT 5
 p:
@@ -16600,7 +16588,7 @@ Superstar 3
 p:Telekom Srbija,c:050001
 4e2f:00eb0000:0ca7:0003:1:0
 Niš TV
-p:Telekom Srbija,c:050001
+p:Telekom Srbija
 4e3c:00eb0000:0ca7:0003:1:0
 Viasat Nature
 p:Telekom Srbija
@@ -16657,10 +16645,10 @@ Klasik TV
 p:Telekom Srbija
 4e34:00eb0000:0ca7:0003:25:0
 Arena Sport 1 HD
-p:Telekom Srbija,c:050007
+p:Telekom Srbija
 4e35:00eb0000:0ca7:0003:25:0
 Arena Sport 2 HD
-p:Telekom Srbija,c:050007
+p:Telekom Srbija
 4e36:00eb0000:0ca7:0003:25:0
 Arena Sport 3 HD
 p:Telekom Srbija
@@ -16696,7 +16684,7 @@ Star HD
 p:Telekom Srbija,c:050007
 4e62:00eb0000:0ca8:0003:1:0
 Star Movies HD
-p:Telekom Srbija,c:050007
+p:Telekom Srbija
 4e71:00eb0000:0ca8:0003:1:0
 Pink Serije
 p:Telekom Srbija
@@ -16762,7 +16750,7 @@ Arena Sport 7 HD
 p:
 4e66:00eb0000:0ca8:0003:25:0
 HBO HD
-p:Telekom Srbija,c:050007
+p:Telekom Srbija
 4e67:00eb0000:0ca8:0003:25:0
 HBO 2 HD
 p:Telekom Srbija
@@ -16861,7 +16849,7 @@ MBC Test2
 p:MBC
 1ee3:00d72cf4:0001:0001:1:0
 News Agensy
-p:IRAN PRESS,c:050001
+p:IRAN PRESS
 0001:00d72d00:0001:ffff:1:0
 Service-1
 p:Service Provider,c:050001
@@ -16880,12 +16868,9 @@ p:DVB-S QPSK 11599H 21.5Â°E
 0001:00d72d66:0001:ffff:1:0
 Iman TV
 p:IDC,c:050001
-000e:00d7aaa7:0002:0000:1:0
-SBN-HD
-p:,c:050007
 0033:00d7aaa7:0002:0000:1:0
 CCTV1-HD
-p:,c:050007
+p:,c:050007,c:150515
 0034:00d7aaa7:0002:0000:1:0
 CCTV2-HD
 p:,c:050007
@@ -16897,7 +16882,7 @@ CCTV4-HD
 p:,c:050007
 0037:00d7aaa7:0002:0000:1:0
 SPORT-HD
-p:,c:050007
+p:
 0038:00d7aaa7:0002:0000:1:0
 CHC-HD
 p:
@@ -16940,6 +16925,9 @@ p:
 0046:00d7aaa7:0002:0000:1:0
 PHX Info HD
 p:
+045a:00d7aaa7:0002:0000:1:0
+SBN-HD
+p:,c:050007,c:150522
 0001:00d7acd3:0001:ffff:1:0
 TANDBERG5
 p:TandbergTV
@@ -16960,7 +16948,7 @@ p:MBC
 p:,c:050001
 0001:00d7ad97:0001:ffff:1:0
 Libya Sport 2 HD
-p:TANDBERG Television,c:050001
+p:TANDBERG Television
 0001:00d7ada7:0001:ffff:1:0
 A SEVICE MAIN
 p:Al Arabiya,c:050007
@@ -16978,10 +16966,10 @@ Al Jazeera English HD
 p:Al Jazeera,c:050001
 13ba:00c00000:03ea:0001:31:0
 Aragon TV
-p:SES
+p:SES,c:050007
 13bb:00c00000:03ea:0001:31:0
 IB3
-p:SES
+p:SES,c:050007
 13bc:00c00000:03ea:0001:31:0
 La 7 Castillaleon
 p:SES
@@ -16993,7 +16981,7 @@ TVG1
 p:SES
 33a6:00c00000:03eb:0001:1:0
 LILO.TV
-p:,c:050001
+p:
 33aa:00c00000:03eb:0001:1:0
 Service 13226
 p:-
@@ -17011,28 +16999,28 @@ Test43
 p:ORS
 33a7:00c00000:03eb:0001:25:0
 ATV2 HD
-p:ATV,c:050001
+p:ATV
 33a8:00c00000:03eb:0001:25:0
 Bibel TV HD
-p:ORS,c:050001
+p:ORS
 33ab:00c00000:03eb:0001:25:0
 Hope TV
-p:-,c:050001
+p:-
 33ac:00c00000:03eb:0001:25:0
 ATV HD
-p:ATV,c:050001
+p:ATV
 78b4:00c00000:03ec:0001:25:0
 M+LCAMPEONES.
 p:Movistar+,c:050001
 78b5:00c00000:03ec:0001:25:0
 M+ VAMOS 3 HD.
-p:PRISA TV
+p:PRISA TV,c:050001
 78b6:00c00000:03ec:0001:25:0
 M+ HITS HD.
-p:Movistar+
+p:Movistar+,c:050001
 78b7:00c00000:03ec:0001:25:0
 M+ GOLF HD.
-p:Movistar+
+p:Movistar+,c:050001
 78b8:00c00000:03ec:0001:25:0
 CAZAyPESCA HD.
 p:Movistar+
@@ -17068,28 +17056,28 @@ oe24.TV HD
 p:-
 33f5:00c00000:03ed:0001:25:0
 ORF2St HD
-p:ORF,c:050001
+p:ORF
 33f6:00c00000:03ed:0001:25:0
 ORF2K HD
-p:ORF,c:050001
+p:ORF
 33f7:00c00000:03ed:0001:25:0
 ORF2B HD
-p:ORF,c:050001
+p:ORF
 33f8:00c00000:03ed:0001:25:0
 ORF2O HD
-p:ORF,c:050001
+p:ORF
 33f9:00c00000:03ed:0001:25:0
 ORF2S HD
-p:ORF,c:050001
+p:ORF
 33fa:00c00000:03ed:0001:25:0
 ORF2T HD
-p:ORF,c:050001
+p:ORF
 33fb:00c00000:03ed:0001:25:0
 ORF2V HD
-p:ORF,c:050001
+p:ORF
 33fc:00c00000:03ed:0001:25:0
 ORF III HD
-p:ORF,c:050001
+p:ORF
 33fd:00c00000:03ed:0001:25:0
 ORF SPORT+ HD
 p:ORF
@@ -17119,7 +17107,7 @@ CMM
 p:SES,c:050007
 109f:00c00000:03ee:0001:31:0
 La Septima
-p:SES,c:050007
+p:SES
 1338:00c00000:03ef:0001:10:0
 ORF HITRADIO OE3
 p:ORF
@@ -17179,7 +17167,7 @@ ORF2N HD
 p:ORF,c:050001
 1335:00c00000:03ef:0001:25:0
 ORF HITRADIO OE3 VISUAL
-p:ORF
+p:ORF,c:050001
 7468:00c00000:03f0:0001:1:0
 M+ VAMOS 3.
 p:DIGITAL+
@@ -17326,19 +17314,19 @@ M+DEPORTESHD
 p:Movistar+,c:050001
 7856:00c00000:03f8:0001:25:0
 M+LCAMPEONES
-p:Movistar+
+p:Movistar+,c:050001
 7857:00c00000:03f8:0001:25:0
 M+ VAMOS 3 HD
-p:PRISA TV
+p:PRISA TV,c:050001
 7859:00c00000:03f8:0001:25:0
 M+ HITS HD
-p:Movistar+
+p:Movistar+,c:050001
 785e:00c00000:03f8:0001:25:0
 M+ CLÁSICOS HD
-p:Movistar+
+p:Movistar+,c:050001
 785f:00c00000:03f8:0001:25:0
 M+Documentales HD
-p:PRISAT TV
+p:PRISAT TV,c:050001
 ef74:00c00000:03f9:0001:25:0
 SAT.1 HD
 p:ProSiebenSat.1,c:050001
@@ -17386,10 +17374,10 @@ Das Erste HD
 p:ARD,c:050001
 283e:00c00000:03fb:0001:25:0
 arte HD
-p:ARD
+p:ARD,c:050001
 283f:00c00000:03fb:0001:25:0
 SWR BW HD
-p:ARD
+p:ARD,c:050001
 2840:00c00000:03fb:0001:25:0
 SWR RLP HD
 p:ARD
@@ -17401,13 +17389,13 @@ WDR HD Aachen
 p:ARD,c:050001
 6eae:00c00000:03fd:0001:25:0
 WDR HD Bielefeld
-p:ARD
+p:ARD,c:050001
 6eaf:00c00000:03fd:0001:25:0
 WDR HD Bonn
-p:ARD
+p:ARD,c:050001
 6eb0:00c00000:03fd:0001:25:0
 WDR HD Dortmund
-p:ARD
+p:ARD,c:050001
 6eb1:00c00000:03fd:0001:25:0
 WDR HD Duisburg
 p:ARD
@@ -17443,13 +17431,13 @@ TRT WORLD HD
 p:Globecast
 1af5:00c00000:03fe:0001:1:0
 ARIRANG HD
-p:Globecast
+p:Globecast,c:050001
 1af9:00c00000:03fe:0001:1:0
 France 24 (en Francais)
-p:Globecast
+p:Globecast,c:050001
 1afa:00c00000:03fe:0001:1:0
 France 24 (en Anglais)
-p:Globecast
+p:Globecast,c:050001
 16ad:00c00000:03ff:0001:1:0
 Lokal-TV-Portal HD
 p:BMT
@@ -17458,16 +17446,16 @@ WOTSCH
 p:BMT
 16a8:00c00000:03ff:0001:25:0
 a.tv HD
-p:BMT,c:050001
+p:BMT
 16a9:00c00000:03ff:0001:25:0
 münchen.tv HD
-p:BMT,c:050001
+p:BMT
 16aa:00c00000:03ff:0001:25:0
 rfo Regional Fernsehen Oberbayern HD
-p:,c:050001
+p:
 16ab:00c00000:03ff:0001:25:0
 a.tv HD .
-p:BMT,c:050001
+p:BMT
 16ac:00c00000:03ff:0001:25:0
 tv.ingolstadt HD
 p:BMT
@@ -17494,7 +17482,7 @@ NDR FS MV HD
 p:ARD,c:050001
 2859:00c00000:0401:0001:25:0
 NDR FS HH HD
-p:ARD
+p:ARD,c:050001
 285a:00c00000:0401:0001:25:0
 NDR FS SH HD
 p:ARD
@@ -17611,10 +17599,10 @@ Neox
 p:SES,c:050007
 2bc2:00c00000:040c:0001:31:0
 Nova
-p:SES,c:050007
+p:SES
 2bc3:00c00000:040c:0001:31:0
 Atreseries
-p:SES,c:050007
+p:SES
 2bc4:00c00000:040c:0001:31:0
 laSexta
 p:SES
@@ -17872,22 +17860,22 @@ RTL HD Austria
 p:RTL,c:050001
 2e91:00c00000:0411:0001:25:0
 VOX HD Austria
-p:RTL
+p:RTL,c:050001
 2e9b:00c00000:0411:0001:25:0
 SUPER RTL HD
-p:RTL
+p:RTL,c:050001
 2ea5:00c00000:0411:0001:25:0
 RTLZWEI HD Austria
-p:RTL
+p:RTL,c:050001
 2eaf:00c00000:0411:0001:25:0
 NITRO HD
-p:RTL
+p:RTL,c:050001
 7568:00c00000:0412:0001:1:0
 DAZNBaloncesto2
 p:Movistar+
 7569:00c00000:0412:0001:1:0
 TEST TP 42
-p:Movistar+
+p:FOXGE
 756b:00c00000:0412:0001:1:0
 M+Baloncesto2
 p:Movistar+
@@ -17910,10 +17898,10 @@ p:Movistar+
 CLASSICA
 p:CANAL+
 7579:00c00000:0412:0001:1:0
-M+ VAMOS 2
-p:Movistar+
+OLD M+ VAMOS 2
+p:DIGITAL+
 757b:00c00000:0412:0001:1:0
-M+LCAMPEONES
+OLD M+LCAMPEONES
 p:Movistar+
 757f:00c00000:0412:0001:1:0
 AXN MOVIES
@@ -17928,8 +17916,8 @@ p:Movistar+
 NEOX
 p:DIGITAL+
 7588:00c00000:0412:0001:1:0
-Movistar Plus
-p:Movistar+
+OLD Movistar Plus
+p:AXN
 7589:00c00000:0412:0001:1:0
 Vamos Bar HD
 p:
@@ -17941,22 +17929,22 @@ p:ProSiebenSat.1
 p:SES ASTRA
 30d6:00c00000:0413:0001:25:0
 Eurosport 1 HD
-p:SES ASTRA,c:050001
+p:SES ASTRA
 30d7:00c00000:0413:0001:25:0
 .
 p:SES ASTRA
 30d8:00c00000:0413:0001:25:0
 DFB.TV
-p:SES ASTRA,c:050001
+p:SES ASTRA
 30e8:00c00000:0413:0001:25:0
 .
 p:ProSiebenSat.1
 30ea:00c00000:0413:0001:25:0
 Eurosport 1 HD Austria
-p:SES ASTRA,c:050001
+p:SES ASTRA
 30f2:00c00000:0413:0001:25:0
 K-TV HD
-p:SES ASTRA,c:050001
+p:SES ASTRA
 30de:00c00000:0413:0001:31:0
 .
 p:SES ASTRA
@@ -18004,7 +17992,7 @@ M+LCAMPEON17
 p:
 7729:00c00000:0416:0001:1:0
 OLD CANAL SUR A.
-p:CANAL +
+p:Movistar+
 772a:00c00000:0416:0001:1:0
 DAZN 2
 p:Movistar+
@@ -18033,20 +18021,20 @@ p:Movistar+
 DAZN F1
 p:Movistar+
 7733:00c00000:0416:0001:1:0
-M+ VAMOS
+OLD M+ VAMOS
 p:Movistar+
 7734:00c00000:0416:0001:1:0
-M+ VAMOS
+OLD M+ VAMOS
 p:Movistar+
 7736:00c00000:0416:0001:1:0
 M+Cine Español
 p:Movistar+
 7738:00c00000:0416:0001:1:0
 OLD 24 HORAS
-p:24H
+p:La2
 7739:00c00000:0416:0001:1:0
-M+DEPORTES2
-p:Digital+
+OLD M+DEPORTES2
+p:Movistar+
 126e:00c00000:0417:0001:1:0
 .1.
 p:BetaDigital
@@ -18073,16 +18061,16 @@ sportdigital EDGE
 p:SES,c:050001
 10d0:00c00000:0418:0001:25:0
 WAIDWERK
-p:SES
+p:SES,c:050001
 10d1:00c00000:0418:0001:25:0
 ClipMyHorse.TV
-p:SES
+p:SES,c:050001
 2c88:00c00000:041a:0001:31:0
 La 1 UHD
 p:SES,c:050007
 2c89:00c00000:041a:0001:31:0
 La 2
-p:SES
+p:SES,c:050007
 2c8a:00c00000:041a:0001:31:0
 24h
 p:SES
@@ -18127,19 +18115,19 @@ DAZN LALIGA 2 HD
 p:,c:050001
 749e:00c00000:041c:0001:25:0
 M+LCAMPEON2
-p:Movistar+
+p:Movistar+,c:050001
 749f:00c00000:041c:0001:25:0
 M+LCAMPEON3 (HD)
-p:Movistar+
+p:Movistar+,c:050001
 74a2:00c00000:041c:0001:25:0
 MEZZO LIVE
-p:DIGITAL+
+p:DIGITAL+,c:050001
 74a3:00c00000:041c:0001:25:0
 M+ LALIGA 3 HD
-p:Movistar+
+p:Movistar+,c:050001
 74a8:00c00000:041c:0001:25:0
 M+ VAMOS 2 HD
-p:Movistar+
+p:Movistar+,c:050001
 5277:00c00000:041d:0001:22:0
 SES 75
 p:BetaDigital
@@ -18163,13 +18151,13 @@ ShopLC HD
 p:BetaDigital,c:050001
 5274:00c00000:041d:0001:25:0
 WELT HD
-p:BetaDigital
+p:BetaDigital,c:050001
 527d:00c00000:041d:0001:25:0
 .
 p:BetaDigital
 527e:00c00000:041d:0001:25:0
 WELT HD Austria
-p:BetaDigital
+p:BetaDigital,c:050001
 768e:00c00000:041e:0001:1:0
 M+Baloncesto
 p:Movistar+
@@ -18220,13 +18208,13 @@ TEST F1
 p:CANAL+
 157c:00c00000:041f:0001:25:0
 DISNEY TV HD
-p:BetaDigital
+p:BetaDigital,c:050001
 157d:00c00000:041f:0001:25:0
 HSE Extra HD
-p:BetaDigital
+p:BetaDigital,c:050001
 157e:00c00000:041f:0001:25:0
 123.live
-p:BetaDigital
+p:BetaDigital,c:050001
 157f:00c00000:041f:0001:25:0
 Deluxe Music HD
 p:BetaDigital
@@ -18244,37 +18232,37 @@ Deluxe Music HD Austria
 p:BetaDigital
 7504:00c00000:0420:0001:25:0
 1ª FEDERACION HD
-p:Movistar+,c:050001
+p:Movistar+
 7508:00c00000:0420:0001:25:0
 M+ VAMOSHD
-p:Movistar+,c:050001
+p:Movistar+
 7509:00c00000:0420:0001:25:0
 M+ ACCIÓN HD
-p:Movistar+,c:050001
+p:Movistar+
 750a:00c00000:0420:0001:25:0
 M+ VAMOSHD
-p:Movistar+,c:050001
+p:Movistar+
 750b:00c00000:0420:0001:25:0
 M+ DRAMA HD
-p:Movistar+,c:050001
+p:Movistar+
 750c:00c00000:0420:0001:25:0
 M+ Originales HD
-p:CANAL+,c:050001
+p:CANAL+
 750d:00c00000:0420:0001:25:0
 M+ LALIGA 2 HD
-p:Movistar+,c:050001
+p:Movistar+
 750f:00c00000:0420:0001:25:0
 M+ LALIGA HD
-p:Movistar+,c:050001
+p:Movistar+
 74ff:00c00000:0420:0001:25:0
 LALIGA TV BAR (HD-H2)
 p:Movistar+,c:050001
 ef10:00c00000:0421:0001:25:0
 RTL HD
-p:CBC,c:050001
+p:CBC
 ef11:00c00000:0421:0001:25:0
 VOX HD
-p:CBC,c:050001
+p:CBC
 ef14:00c00000:0421:0001:25:0
 ntv HD
 p:CBC
@@ -18502,7 +18490,7 @@ MDR Thüringen HD
 p:ARD,c:050001
 2873:00c00000:0425:0001:25:0
 hr-fernsehen HD
-p:ARD,c:050001
+p:ARD
 7531:00c00000:0426:0001:25:0
 DAZN F1 HD
 p:Movistar+,c:050001
@@ -18517,7 +18505,7 @@ DAZN LALIGA HD
 p:DIGITAL+,c:050001
 7535:00c00000:0426:0001:25:0
 EUROSPORT1HD
-p:MOVISTAR+
+p:MOVISTAR+,c:050001
 7536:00c00000:0426:0001:25:0
 M+BaloncestoHD
 p:Movistar+
@@ -18580,16 +18568,16 @@ CNN Int.
 p:SES ASTRA
 1644:00c00000:042c:0001:1:0
 DW English HD
-p:Deutsche Welle,c:050001
+p:Deutsche Welle
 1645:00c00000:042c:0001:1:0
 TVMonaco
-p:EasyTools,c:050001
+p:EasyTools
 164e:00c00000:042c:0001:1:0
 CNN Int.
 p:SES ASTRA
 1647:00c00000:042c:0001:25:0
 Cubavision Internacional
-p:OVERON,c:050001
+p:OVERON
 164f:00c00000:042c:0001:25:0
 CGTN HD
 p:GLOBECAST
@@ -18625,19 +18613,19 @@ RMC DECOUVERTE
 p:CSAT,c:050001
 2012:00c00000:0430:0001:25:0
 BEIN SPORTS 2
-p:CSAT
+p:CSAT,c:050001
 2013:00c00000:0430:0001:25:0
 BEIN SPORTS 3
-p:CSAT
+p:CSAT,c:050001
 2014:00c00000:0430:0001:25:0
 TFX
-p:CSAT
+p:CSAT,c:050001
 2015:00c00000:0430:0001:25:0
 TMC
-p:CSAT
+p:CSAT,c:050001
 2016:00c00000:0430:0001:31:0
 FRANCE 2 UHD HDR
-p:CSAT
+p:CSAT,c:050007
 6e2d:00c00000:0431:0001:1:0
 Xplore
 p:SES,c:050001
@@ -18652,10 +18640,10 @@ Deluxe Dance by Kontor
 p:SES,c:050001
 6e43:00c00000:0431:0001:1:0
 Just Cooking
-p:SES,c:050001
+p:SES
 6e44:00c00000:0431:0001:1:0
 Just Fishing
-p:SES,c:050001
+p:SES
 6e45:00c00000:0431:0001:1:0
 Höhenrausch
 p:SES
@@ -18739,7 +18727,7 @@ Nick/Comedy Central+1
 p:MTV Networks Europe
 6ff7:00c00000:0436:0001:1:0
 Nick Jr..
-p:MTV Networks Europe,c:050001
+p:MTV Networks Europe
 6ff9:00c00000:0436:0001:1:0
 Nick Junior Global
 p:MTV Networks Europe
@@ -18778,7 +18766,7 @@ DFB.TV FREE
 p:,c:050001
 2270:00c00000:0438:0001:1:0
 F3 CORSEVIASTELLA
-p:CSAT
+p:CSAT,c:050001
 1f5e:00c00000:0438:0001:2:0
 EUROPE 2
 p:CSAT
@@ -18808,7 +18796,7 @@ CANAL+BOX OFFICE
 p:CSAT,c:050001
 2271:00c00000:0438:0001:25:0
 CANAL+FOOT
-p:CSAT
+p:CSAT,c:050001
 226e:00c00000:0438:0001:31:0
 CANAL+ UHD HDR
 p:CSAT,c:050007
@@ -19039,7 +19027,7 @@ VOX Austria
 p:RTL,c:050001
 708a:00c00000:0443:0001:1:0
 RTLZWEI Austria
-p:RTL
+p:RTL,c:050001
 708f:00c00000:0443:0001:1:0
 SUPER RTL A
 p:RTL
@@ -19210,16 +19198,16 @@ ARTE
 p:CSAT,c:050001
 2590:00c00000:0448:0001:25:0
 CANAL+LIVE 10
-p:CSAT
+p:CSAT,c:050007
 2591:00c00000:0448:0001:25:0
 LA CHAINE METEO
-p:CSAT
+p:CSAT,c:050007
 2592:00c00000:0448:0001:25:0
 FRANCEINFO:
-p:CSAT
+p:CSAT,c:050001
 2593:00c00000:0448:0001:25:0
 CANAL+LIVE 3
-p:CSAT
+p:CSAT,c:050007
 21ae:00c00000:0448:0001:201:0
 MOSAIQUE
 p:CSAT
@@ -19231,7 +19219,7 @@ CNN Int.
 p:
 0802:00c00000:0449:0001:25:0
 HGTV HD
-p:,c:050001
+p:
 07d0:00c00000:0449:0001:25:0
 Eurosport 1 HD
 p:,c:050001
@@ -19252,10 +19240,10 @@ TELE 5 HD Austria
 p:,c:050001
 07f8:00c00000:0449:0001:25:0
 TLC HD
-p:,c:050001
+p:
 07fa:00c00000:0449:0001:25:0
 TLC HD Austria
-p:,c:050001
+p:
 23aa:00c00000:044a:0001:1:0
 12363V SID 0x23aa
 p:DVB-S QPSK 12363V 19.2Â°E
@@ -19345,22 +19333,22 @@ NICKTOONS
 p:CSAT,c:050007
 2716:00c00000:044c:0001:25:0
 NICKELODEON JUNIOR
-p:CSAT
+p:CSAT,c:050007
 2717:00c00000:044c:0001:25:0
 EQUIDIA
-p:CSAT
+p:CSAT,c:050007
 2718:00c00000:044c:0001:25:0
 MEZZO LIVE
-p:CSAT
+p:CSAT,c:050007
 2719:00c00000:044c:0001:25:0
 MAN X
-p:CSAT
+p:CSAT,c:050007
 271b:00c00000:044c:0001:25:0
 CANAL+LIVE 8
-p:CSAT
+p:CSAT,c:050007
 271c:00c00000:044c:0001:25:0
 CANAL+LIVE 9
-p:CSAT
+p:CSAT,c:050007
 271d:00c00000:044c:0001:25:0
 CANAL+LIVE 2
 p:CSAT
@@ -19378,10 +19366,10 @@ Astra Demo
 p:
 6dca:00c00000:044d:0001:22:0
 DOKUSAT
-p:,c:050001
+p:
 6dcb:00c00000:044d:0001:22:0
 volksmusik.tv
-p:,c:050001
+p:
 445c:00c00000:0453:0001:1:0
 SAT.1
 p:ProSiebenSat.1
@@ -19426,7 +19414,7 @@ Algerie 3
 p:SES ASTRA
 2f6c:00c00000:0454:0001:1:0
 RMC Life
-p:RMC BFM
+p:RMC BFM,c:050001
 2f6d:00c00000:0454:0001:1:0
 RMC Life
 p:RMC BFM
@@ -19447,19 +19435,19 @@ TELE 5 HD
 p:BetaDigital,c:050001
 151a:00c00000:0455:0001:25:0
 DMAX HD
-p:BetaDigital
+p:BetaDigital,c:050001
 151b:00c00000:0455:0001:25:0
 Juwelo HD
-p:BetaDigital
+p:BetaDigital,c:050001
 151c:00c00000:0455:0001:25:0
 pearl.tv HD Shop
-p:BetaDigital
+p:BetaDigital,c:050001
 152d:00c00000:0455:0001:25:0
 TELE 5 HD Austria
-p:BetaDigital
+p:BetaDigital,c:050001
 152e:00c00000:0455:0001:25:0
 DMAX HD Austria
-p:BetaDigital
+p:BetaDigital,c:050001
 1c20:00c00000:0457:0001:1:0
 Bloomberg Europe TV
 p:SES ASTRA
@@ -19519,34 +19507,34 @@ ALT_One Terra
 p:SES,c:050001
 2939:00c00000:0458:0001:1:0
 ALT_Deluxe Rock
-p:SES
+p:SES,c:050001
 293a:00c00000:0458:0001:1:0
 ALT_Deluxe Rap
-p:SES
+p:SES,c:050001
 293b:00c00000:0458:0001:1:0
 ALT_Deluxe Dance by Kontor
-p:SES
+p:SES,c:050001
 293c:00c00000:0458:0001:1:0
 ALT_Deluxe Flashback
-p:SES
+p:SES,c:050001
 293d:00c00000:0458:0001:1:0
 ALT_Just Cooking
-p:SES
+p:SES,c:050001
 293e:00c00000:0458:0001:1:0
 ALT_Just Fishing
-p:SES
+p:SES,c:050001
 293f:00c00000:0458:0001:1:0
 ALT_Deluxe Lounge
-p:SES
+p:SES,c:050001
 2940:00c00000:0458:0001:1:0
 ALT_Höhenrausch
-p:SES
+p:SES,c:050001
 2941:00c00000:0458:0001:1:0
 ALT_Crime Time
-p:SES
+p:SES,c:050001
 2942:00c00000:0458:0001:1:0
 ALT_SERIEN+
-p:SES
+p:SES,c:050001
 313e:00c00000:0459:0001:1:0
 More Than Sports TV
 p:SES
@@ -19600,7 +19588,7 @@ One Terra HD
 p:SES,c:050001
 2969:00c00000:045a:0001:25:0
 Xplore HD
-p:SES
+p:SES,c:050001
 296b:00c00000:045a:0001:25:0
 Deluxe Dance by Kontor HD
 p:SES
@@ -19618,7 +19606,7 @@ Deluxe Rap HD
 p:SES
 3337:00c00000:045b:0001:1:0
 Service 13111
-p:ServusTV
+p:ServusTV,c:050001
 3354:00c00000:045b:0001:2:0
 RADIO MARIA
 p:Radio Maria Österreich
@@ -19627,34 +19615,34 @@ Service 13101
 p:MIT-xperts GmbH,c:050001
 332e:00c00000:045b:0001:22:0
 NITRO Austria
-p:RTL
+p:RTL,c:050001
 332f:00c00000:045b:0001:22:0
 DOKUSAT SD
-p:
+p:,c:050001
 3330:00c00000:045b:0001:22:0
 LT1-OOE
-p:-
+p:-,c:050001
 3332:00c00000:045b:0001:22:0
 Shop LC
-p:ORS
+p:ORS,c:050001
 3333:00c00000:045b:0001:22:0
 Neuer Sender
-p:MIT-xperts GmbH
+p:MIT-xperts GmbH,c:050001
 3336:00c00000:045b:0001:22:0
 Genius TV
-p:TV2000plus
+p:TV2000plus,c:050001
 3338:00c00000:045b:0001:22:0
 JOYN Mediathek Austria
-p:MIT-xperts GmbH
+p:MIT-xperts GmbH,c:050001
 3339:00c00000:045b:0001:22:0
 L-TV
-p:
+p:,c:050001
 3355:00c00000:045b:0001:25:0
 EWTN katholisches TV HD
 p:EWTN
 29cc:00c00000:045c:0001:25:0
 Just Fishing HD
-p:SES,c:050001
+p:SES
 29d0:00c00000:045c:0001:25:0
 Crime Time HD
 p:SES
@@ -19705,28 +19693,28 @@ NRJ
 p:M7 Group
 1005:00c00000:0451:0035:22:0
 BVN
-p:M7,c:050001
+p:M7
 1006:00c00000:0451:0035:22:0
 AB3
-p:M7 Group,c:050001
+p:M7 Group
 1009:00c00000:0451:0035:22:0
 INPLUS.
-p:M7,c:050001
+p:M7
 100a:00c00000:0451:0035:22:0
 INPLUS
-p:M7,c:050001
+p:M7
 100b:00c00000:0451:0035:22:0
 Hustler TV
-p:M7 Group,c:050001
+p:M7 Group
 100d:00c00000:0451:0035:22:0
 Hustler TV CZ
-p:M7 Group,c:050001
+p:M7 Group
 1013:00c00000:0451:0035:22:0
 Bergblick
-p:M7 Group,c:050001
+p:M7 Group
 101c:00c00000:0451:0035:25:0
 CANAL+ Action
-p:M7 Group,c:050001
+p:M7 Group
 1020:00c00000:0451:0035:25:0
 CANAL+ Golf
 p:M7 Group
@@ -19804,7 +19792,7 @@ Sky Sport Austria 1
 p:SKY,c:050001
 0091:00c00000:0004:0085:25:0
 Sky Sport Premier League
-p:SKY,c:050001
+p:SKY
 0701:00c00000:0005:0085:1:0
 DISNEY TV
 p:BetaDigital
@@ -19876,7 +19864,7 @@ Sky Cinema Premiere
 p:SKY,c:050001
 0301:00c00000:0007:0085:1:0
 Shop LC
-p:BetaDigital,c:050001
+p:BetaDigital
 0307:00c00000:0007:0085:1:0
 MediaShop- Meine Einkaufswelt
 p:BetaDigital
@@ -19936,13 +19924,13 @@ HISTORY Channel
 p:SKY,c:050001
 007a:00c00000:000b:0085:25:0
 DAZN 2
-p:SKY
+p:SKY,c:050001
 0084:00c00000:000b:0085:25:0
 DAZN 1
-p:SKY
+p:SKY,c:050001
 0088:00c00000:000b:0085:25:0
 Warner TV Comedy
-p:SKY
+p:SKY,c:050001
 008e:00c00000:000b:0085:25:0
 Sky Showcase
 p:SKY
@@ -22591,7 +22579,7 @@ Polsat X HD
 p:Cyfrowy Polsat S.A,c:050001
 1c8c:00820000:1ce8:0071:1:0
 Disco Polo Music
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 1c8d:00820000:1ce8:0071:1:0
 TV Okazje
 p:Cyfrowy Polsat S.A
@@ -22750,13 +22738,13 @@ Polsat Doku HD
 p:Cyfrowy Polsat SA
 2907:00820000:1edc:0071:1:0
 Nat Geo People HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 2908:00820000:1edc:0071:1:0
 Polsat Viasat Nature HD
-p:Cyfrowy Polsat SA
+p:Cyfrowy Polsat SA,c:050001
 2909:00820000:1edc:0071:1:0
 Eska Rock HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 290a:00820000:1edc:0071:1:0
 Extreme Sports HD
 p:Cyfrowy Polsat S.A.
@@ -22816,10 +22804,10 @@ TV6 HD
 p:Cyfrowy Polsat S.A.,c:050001
 3396:00820000:3390:0071:1:0
 Polsat Cafe HD
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 3398:00820000:3390:0071:1:0
 Polsat Film HD
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 3399:00820000:3390:0071:1:0
 Polsat News HD
 p:Cyfrowy Polsat S.A.
@@ -22978,7 +22966,7 @@ Tamazight HD
 p:SNRT
 005b:00820000:1770:00be:1:0
 TV2000
-p:TV2000,c:050001
+p:TV2000
 005c:00820000:1770:00be:2:0
 inBlu2000
 p:TV2000
@@ -23011,10 +22999,10 @@ LA7 HD
 p:,c:050001
 0050:00820000:1770:00be:25:0
 TELESARDEGNA
-p:,c:050001
+p:
 0051:00820000:1770:00be:25:0
 RADIONORBA TV
-p:,c:050001
+p:
 03f2:00820000:251c:00d5:1:0
 Ird HiSi
 p:VIVACOM
@@ -23743,7 +23731,7 @@ Cine34 HD
 p:Mediaset,c:050001
 0076:00820000:04b0:0110:25:0
 VIRGIN RADIO
-p:Mediaset
+p:Mediaset,c:050001
 0077:00820000:04b0:0110:25:0
 RADIO MONTE CARLO
 p:Mediaset
@@ -23866,13 +23854,13 @@ CANAL+ FILM HD
 p:CANAL+,c:050001
 32cf:00820000:0190:013e:1:0
 CANAL+ DOKUMENT HD
-p:CANAL+
+p:CANAL+,c:050001
 32d0:00820000:0190:013e:1:0
 CANAL+ SERIALE HD
-p:
+p:,c:050001
 32d7:00820000:0190:013e:1:0
 TVP Kultura HD
-p:CANAL+
+p:CANAL+,c:050001
 32dc:00820000:0190:013e:1:0
 CANAL+ PREMIUM HD
 p:CANAL+
@@ -23914,7 +23902,7 @@ CANAL+ 4K ULTRA HD
 p:CANAL+
 32db:00820000:0190:013e:31:0
 CANAL+ 4K ULTRA HD
-p:CANAL+
+p:CANAL+,c:050007
 02bd:00820000:02bc:013e:25:0
 Eurosport 1 International HD
 p:Warner Bros. Discovery,c:050001
@@ -23941,7 +23929,7 @@ Iran International HD
 p:Volant Media,c:050001
 01f9:00820000:0384:013e:1:0
 MC EU
-p:Itep Pictures
+p:Itep Pictures,c:050001
 01fe:00820000:0384:013e:1:0
 Parole di Vita
 p:M-Three Satcom
@@ -23968,7 +23956,7 @@ Bayyinat TV
 p:,c:050001
 01fa:00820000:0384:013e:25:0
 RUDAW HD
-p:iKOMG
+p:iKOMG,c:050001
 01fb:00820000:0384:013e:25:0
 Al Mayadeen HD
 p:
@@ -23980,7 +23968,7 @@ Historia Poland
 p:Discovery
 10dd:00820000:03e8:013e:25:0
 Discovery Poland HD
-p:TVN WBD,c:050001
+p:TVN WBD
 10de:00820000:03e8:013e:25:0
 TLC HD
 p:TVN WBD
@@ -24013,25 +24001,25 @@ HGTV Italy HD
 p:Discovery
 3784:00820000:044c:013e:1:0
 KINO POLSKA HD
-p:CANAL+,c:050001
+p:CANAL+
 3785:00820000:044c:013e:1:0
 Kino Polska Muzyka
-p:CANAL+,c:050001
+p:CANAL+
 3786:00820000:044c:013e:1:0
 FILMBOX+ action
-p:CANAL+,c:050001
+p:CANAL+
 3787:00820000:044c:013e:1:0
 FILMBOX+ emotion
-p:CANAL+,c:050001
+p:CANAL+
 3788:00820000:044c:013e:1:0
 FILMBOX+ comedy
-p:CANAL+,c:050001
+p:CANAL+
 3789:00820000:044c:013e:1:0
 FILMBOX+ hits
-p:CANAL+,c:050001
+p:CANAL+
 378a:00820000:044c:013e:1:0
 FILMBOX+ one
-p:CANAL+,c:050001
+p:CANAL+
 378d:00820000:044c:013e:1:0
 RTL TVi HD
 p:CANAL+
@@ -24151,10 +24139,10 @@ CANAL+ SPORT 5 HD
 p:CANAL+,c:050001
 3abd:00820000:0514:013e:1:0
 TVP 1 HD
-p:CANAL+,c:050001
+p:CANAL+
 3abe:00820000:0514:013e:1:0
 Romance TV
-p:CANAL+,c:050001
+p:CANAL+
 3acb:00820000:0514:013e:1:0
 Planete+ HD
 p:CANAL+
@@ -24202,13 +24190,13 @@ CANAL+ SPORT 4 HD
 p:CANAL+
 1401:00820000:05dc:013e:1:0
 AMC
-p:CANAL+,c:050001
+p:CANAL+
 1402:00820000:05dc:013e:1:0
 Motowizja HD
-p:CANAL+,c:050001
+p:CANAL+
 1403:00820000:05dc:013e:1:0
 TVS
-p:CANAL+,c:050001
+p:CANAL+
 1404:00820000:05dc:013e:1:0
 TVP ABC
 p:CANAL+
@@ -24256,16 +24244,16 @@ HBO3 HD
 p:CANAL+,c:050001
 13fc:00820000:05dc:013e:1:0
 TeenNick
-p:CANAL+,c:050001
+p:CANAL+
 13fd:00820000:05dc:013e:1:0
 Viasat True Crime
-p:CANAL+,c:050001
+p:CANAL+
 13fe:00820000:05dc:013e:1:0
 AXN SPIN HD
-p:CANAL+,c:050001
+p:CANAL+
 13ff:00820000:05dc:013e:1:0
 Active Family
-p:CANAL+,c:050001
+p:CANAL+
 1419:00820000:05dc:013e:2:0
 JASNA GORA
 p:CANAL+
@@ -24442,7 +24430,7 @@ Rai Movie
 p:Rai,c:050001
 0d50:00820000:1450:013e:25:0
 Senato
-p:Rai
+p:Rai,c:050001
 0d4f:00820000:1450:013e:31:0
 Rai 4K
 p:Rai,c:050007
@@ -24454,28 +24442,28 @@ Cricket Gold
 p:MuxIP,c:050001
 02c0:00820000:14b4:013e:1:0
 Ayozat TV
-p:MuxIP
+p:MuxIP,c:050001
 02c3:00820000:14b4:013e:1:0
 Sports First
-p:MuxIP
+p:MuxIP,c:050001
 02c8:00820000:14b4:013e:1:0
 World Fishing Network
-p:MuxIP
+p:MuxIP,c:050001
 02ca:00820000:14b4:013e:1:0
 TV5 Monde Info
-p:MuxIP
+p:MuxIP,c:050001
 02c9:00820000:14b4:013e:25:0
 wedotv Movies
-p:Amtecco
+p:Amtecco,c:050001
 0191:00820000:1518:013e:1:0
 MAD VIBES HD
 p:NOVA,c:050001
 0192:00820000:1518:013e:1:0
 MAD REWIND HD
-p:NOVA,c:050001
+p:NOVA
 0193:00820000:1518:013e:1:0
 MagentaSportHighlights
-p:NOVA,c:050001
+p:NOVA
 0194:00820000:1518:013e:1:0
 Travel Channel HD
 p:NOVA
@@ -24652,10 +24640,10 @@ Kabelio 3+ Series
 p:KABELIO.CH,c:050001
 0067:00820000:1644:013e:25:0
 Kabelio 3+ Adrenalin
-p:KABELIO.CH
+p:KABELIO.CH,c:050001
 0068:00820000:1644:013e:25:0
 Kabelio 3+ Emotion
-p:KABELIO.CH
+p:KABELIO.CH,c:050001
 0069:00820000:1644:013e:25:0
 Kabelio 3+ Crime
 p:KABELIO.CH
@@ -24709,10 +24697,10 @@ p:KABELIO.CH
 p:NOVA,c:050001
 1bbe:00820000:17d4:013e:1:0
 Novasports1 League HD
-p:NOVA
+p:NOVA,c:050001
 1bbf:00820000:17d4:013e:1:0
 Viasat True Crime HD
-p:NOVA
+p:NOVA,c:050001
 1bc0:00820000:17d4:013e:1:0
 ducktv
 p:NOVA
@@ -24799,37 +24787,37 @@ MTV Polska HD
 p:Cyfrowy Polsat S.A.,c:050001
 0010:00820000:1964:013e:1:0
 Polsat Comedy Central Extra
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0019:00820000:1964:013e:1:0
 MTV Commercial
 p:
 0020:00820000:1964:013e:1:0
 Comedy Central HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0021:00820000:1964:013e:1:0
 Paramount Network Polska
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 003d:00820000:1964:013e:1:0
 Eurosport 3 HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 003e:00820000:1964:013e:1:0
 Eurosport 4 HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 003f:00820000:1964:013e:1:0
 VOD 205
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0040:00820000:1964:013e:1:0
 VOD 206
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0041:00820000:1964:013e:1:0
 VOD 207
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0042:00820000:1964:013e:1:0
 VOD 208
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0045:00820000:1964:013e:1:0
 Nicktoons HD
-p:Cyfrowy Polsat S.A.
+p:Cyfrowy Polsat S.A.,c:050001
 0314:00820000:1b58:013e:1:0
 mta-muslim tv
 p:Telespazio
@@ -25012,10 +25000,10 @@ VOA Persian TV
 p:
 015f:00820000:1c84:013e:1:0
 Discovery HD
-p:NOVA,c:050001
+p:NOVA
 0160:00820000:1c84:013e:1:0
 Naftemporiki TV HD
-p:NOVA,c:050001
+p:NOVA
 0161:00820000:1c84:013e:1:0
 SID_353
 p:NOVA
@@ -25213,7 +25201,7 @@ OMAN TV HD
 p:Etisalat
 07e0:00820000:22c4:013e:1:0
 BBC Brit
-p:GLOBECAST,c:050001
+p:GLOBECAST
 07e3:00820000:22c4:013e:1:0
 BBC CBeebies
 p:GLOBECAST
@@ -25243,7 +25231,7 @@ BBC Brit
 p:GLOBECAST,c:050001
 07db:00820000:22c4:013e:25:0
 BBC Lifestyle HD
-p:GLOBECAST,c:050001
+p:GLOBECAST
 232b:00820000:2328:013e:1:0
 Ronahi TV
 p:STN
@@ -25336,7 +25324,7 @@ Al Jazeera HD
 p:Arqiva,c:050001
 0642:00820000:2454:013e:25:0
 Al Jazeera Now HD
-p:Al Jazeera
+p:Al Jazeera,c:050001
 0643:00820000:2454:013e:25:0
 Al Jazeera Live HD
 p:Al Jazeera
@@ -25354,10 +25342,10 @@ MyZen TV HD
 p:NOVA,c:050001
 025c:00820000:2774:013e:1:0
 NR1 HD
-p:NOVA,c:050001
+p:NOVA
 025d:00820000:2774:013e:1:0
 INPLUS
-p:NOVA,c:050001
+p:NOVA
 025e:00820000:2774:013e:1:0
 Crime+Investigation
 p:NOVA
@@ -25387,7 +25375,7 @@ CANAL+ 360
 p:CANAL+,c:050001
 1132:00820000:2af8:013e:1:0
 CANAL+ 1 HD
-p:CANAL+
+p:CANAL+,c:050001
 1133:00820000:2af8:013e:1:0
 BBC FIRST
 p:CANAL+
@@ -25447,10 +25435,10 @@ Greater Love
 p:Encoder
 11fc:00820000:2b5c:013e:1:0
 Museum 4K
-p:
+p:,c:050007
 11fd:00820000:2b5c:013e:1:0
 MyZen 4K
-p:
+p:,c:050007
 11ff:00820000:2b5c:013e:1:0
 APEX
 p:
@@ -25573,7 +25561,7 @@ Kabelio TVO
 p:KABELIO.CH,c:050001
 00cd:00820000:2c24:013e:25:0
 Kabelio TV SuedOst
-p:KABELIO.CH
+p:KABELIO.CH,c:050001
 00ce:00820000:2c24:013e:25:0
 Kabelio Tele M1
 p:KABELIO.CH
@@ -25714,7 +25702,7 @@ FilmMania
 p:Cyfrowy Polsat S.A.,c:050001
 3e1e:00820000:2ee0:013e:1:0
 E! Entertainment
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 3e1f:00820000:2ee0:013e:1:0
 Polsat Film 2 HD
 p:
@@ -25766,9 +25754,6 @@ p:M7 Group
 4231:00820000:2f44:013e:1:0
 Salvation TV MENA
 p:ViewMedia
-4233:00820000:2f44:013e:1:0
-Super!
-p:Persidera
 4235:00820000:2f44:013e:1:0
 BeJoy.kids
 p:M-Three Satcom
@@ -25783,10 +25768,13 @@ Eutelsat Data 1
 p:Eutelsat
 421c:00820000:2f44:013e:22:0
 UATV
-p:COSMONOVA LLC,c:050001
+p:COSMONOVA LLC
 422d:00820000:2f44:013e:22:0
 Class TV Moda
 p:M-Three Satcom
+4233:00820000:2f44:013e:22:0
+Super!
+p:Persidera
 4236:00820000:2f44:013e:22:0
 Dim TV
 p:COSMONOVA LLC
@@ -25798,7 +25786,7 @@ Brazzers TV UM
 p:iKO Media Group,c:050001
 4209:00820000:2f44:013e:25:0
 Brazzers TV UM Nova
-p:iKO Media Group,c:050001
+p:iKO Media Group
 422c:00820000:2f44:013e:25:0
 Brazzers TV
 p:M7 Group
@@ -25831,16 +25819,16 @@ SVOBODA
 p:Svoboda Satellite,c:050001
 0066:00820000:2fa8:013e:25:0
 SVOBODA NEWS
-p:Svoboda Satellite,c:050001
+p:Svoboda Satellite
 0067:00820000:2fa8:013e:25:0
 GORDON Live
-p:Svoboda Satellite,c:050001
+p:Svoboda Satellite
 0068:00820000:2fa8:013e:25:0
 Russia's Future
-p:Svoboda Satellite,c:050001
+p:Svoboda Satellite
 0069:00820000:2fa8:013e:25:0
 SVOBODA+
-p:Svoboda Satellite,c:050001
+p:Svoboda Satellite
 006a:00820000:2fa8:013e:25:0
 Belarus Tomorrow
 p:Svoboda Satellite
@@ -26101,7 +26089,7 @@ Rai Sport
 p:Rai,c:050001
 4534:00820000:30d4:013e:25:0
 Rai 5
-p:Rai,c:050001
+p:Rai
 454f:00820000:30d4:013e:25:0
 Rai 3 TGR Südtirol HD
 p:Rai
@@ -26158,22 +26146,22 @@ Polsat Sport Premium 1
 p:Cyfrowy Polsat S.A.,c:050001
 070a:00820000:32c8:013e:1:0
 Polsat Sport Premium 2
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 070b:00820000:32c8:013e:1:0
 Eleven Sports 1
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 070c:00820000:32c8:013e:1:0
 Eleven Sports 2
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 0710:00820000:32c8:013e:1:0
 Eleven Sports 3
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 0711:00820000:32c8:013e:1:0
 Eleven Sports 4
-p:Cyfrowy Polsat S.A.,c:050001
+p:Cyfrowy Polsat S.A.
 070f:00820000:32c8:013e:31:0
 Eleven Sports 1 4K
-p:Cyfrowy Polsat S.A.,c:050007
+p:Cyfrowy Polsat S.A.
 1c85:00820000:332c:013e:1:0
 Daystar SD
 p:
@@ -26188,7 +26176,7 @@ ARMPUB TV
 p:
 1c8e:00820000:332c:013e:1:0
 Glorious TV
-p:FFmpeg,c:050001
+p:FFmpeg
 1c99:00820000:332c:013e:1:0
 Eco TV
 p:Harmonic
@@ -26221,7 +26209,7 @@ Sender Neu Jerusalem
 p:Telespazio
 134b:00820000:33f4:013e:1:0
 HADI TV 3
-p:Telespazio,c:050001
+p:Telespazio
 1361:00820000:33f4:013e:1:0
 Canale Italia 83
 p:Telespazio
@@ -26272,19 +26260,19 @@ France 24 HD (en Francais)
 p:Globecast,c:050001
 0328:00820000:3bc4:013e:25:0
 France 24 HD (in English)
-p:Globecast
+p:Globecast,c:050001
 0367:00820000:3c28:013e:1:0
 CCTV 4E
 p:CCTV,c:050001
 0368:00820000:3c28:013e:1:0
 CGTN
-p:CCTV,c:050001
+p:CCTV
 0369:00820000:3c28:013e:1:0
 CGTN Documentary
-p:CCTV,c:050001
+p:CCTV
 036a:00820000:3c28:013e:1:0
 CGTN E
-p:CCTV,c:050001
+p:CCTV
 036b:00820000:3c28:013e:1:0
 CGTN F
 p:CCTV
@@ -26302,22 +26290,22 @@ Redlight HD
 p:Telespazio,c:050001
 4238:00820000:3db8:013e:1:0
 Padre Pio Tv
-p:Telespazio
+p:Telespazio,c:050001
 423b:00820000:3db8:013e:1:0
 TELE 5
-p:Telespazio
+p:Telespazio,c:050001
 423c:00820000:3db8:013e:1:0
 Polonia 1
-p:Telespazio
+p:Telespazio,c:050001
 423d:00820000:3db8:013e:1:0
 Water Planet V1
-p:Telespazio
+p:Telespazio,c:050001
 423e:00820000:3db8:013e:1:0
 Water Planet
-p:Telespazio
+p:Telespazio,c:050001
 423f:00820000:3db8:013e:1:0
 Novela Tv V1
-p:Telespazio
+p:Telespazio,c:050001
 4240:00820000:3db8:013e:1:0
 Novela Tv
 p:Telespazio
@@ -26437,7 +26425,7 @@ TF1
 p:Eutelsat,c:050001
 0516:00820000:2e7c:013f:1:0
 FRANCE 2
-p:Eutelsat,c:050001
+p:Eutelsat
 0517:00820000:2e7c:013f:1:0
 FRANCE 3
 p:Eutelsat
@@ -26521,13 +26509,13 @@ Sky Cinema Uno
 p:SkyItalia,c:050001
 3792:00820000:15e0:fbff:25:0
 Sky Atlantic
-p:SkyItalia
+p:SkyItalia,c:050001
 2da4:00820000:15e0:fbff:25:0
 Sky Serie
-p:SkyItalia
+p:SkyItalia,c:050001
 2da6:00820000:15e0:fbff:25:0
 Sky Investigation
-p:SkyItalia
+p:SkyItalia,c:050001
 0dea:00820000:15e0:fbff:25:0
 Sky Sport Business 2
 p:SkyItalia,c:050001
@@ -26608,22 +26596,22 @@ Sky Sport MotoGP
 p:SkyItalia,c:050001
 2b10:00820000:1900:fbff:25:0
 Sky Sport Arena
-p:SkyItalia,c:050001
+p:SkyItalia
 2d6c:00820000:1900:fbff:31:0
 Sky Sport 4k
-p:SkyItalia,c:050007
+p:SkyItalia
 3c07:00820000:19c8:fbff:1:0
 Boomerang
 p:SkyItalia
 2c28:00820000:19c8:fbff:1:0
 Deejay TV
-p:SkyItalia,c:050001
+p:SkyItalia
 2c2f:00820000:19c8:fbff:1:0
 Sky Sport Info
-p:SkyItalia,c:050001
+p:SkyItalia
 2c31:00820000:19c8:fbff:1:0
 DeAJunior
-p:SkyItalia,c:050001
+p:SkyItalia
 057c:00820000:19c8:fbff:1:0
 Comedy Central
 p:SkyItalia,c:050001
@@ -26638,7 +26626,7 @@ Fox News
 p:SkyItalia
 1fac:00820000:19c8:fbff:1:0
 Sky News
-p:SkyItalia,c:050001
+p:SkyItalia
 2bbf:00820000:19c8:fbff:1:0
 IEPG Data
 p:SkyItalia
@@ -26647,7 +26635,7 @@ DeAKids
 p:SkyItalia
 2bcb:00820000:19c8:fbff:1:0
 CNN Intl.
-p:SkyItalia,c:050001
+p:SkyItalia
 38d0:00820000:19c8:fbff:1:0
 Fox Business
 p:SkyItalia
@@ -26659,7 +26647,7 @@ CACCIA e Pesca
 p:SkyItalia
 2c2b:00820000:19c8:fbff:25:0
 Documentari HD
-p:SkyItalia,c:050001
+p:SkyItalia
 2c32:00820000:19c8:fbff:25:0
 Bambini HD
 p:SkyItalia
@@ -26671,13 +26659,13 @@ News HD
 p:SkyItalia
 1c3f:00820000:19c8:fbff:25:0
 Sky Cinema Romance
-p:SkyItalia,c:050001
+p:SkyItalia
 2b42:00820000:19c8:fbff:25:0
 Sky Arte
-p:SkyItalia,c:050001
+p:SkyItalia
 2b43:00820000:19c8:fbff:25:0
 Sky Arte
-p:SkyItalia,c:050001
+p:SkyItalia
 2c46:00820000:19c8:fbff:25:0
 Cinema HD
 p:SkyItalia
@@ -26719,7 +26707,7 @@ IEPG Data
 p:SkyItalia
 2b16:00820000:1a90:fbff:25:0
 Sky Cinema Comedy
-p:SkyItalia
+p:SkyItalia,c:050001
 1018:00820000:1a90:fbff:25:0
 cielo
 p:SkyItalia,c:050001
@@ -26731,13 +26719,13 @@ Sky Sport
 p:SkyItalia,c:050001
 1c50:00820000:1a90:fbff:25:0
 Sky Sport Max
-p:SkyItalia
+p:SkyItalia,c:050001
 1c5c:00820000:1a90:fbff:25:0
 TV8 HD
-p:SkyItalia
+p:SkyItalia,c:050001
 1c66:00820000:1a90:fbff:25:0
 TV8 HD
-p:SkyItalia
+p:SkyItalia,c:050001
 1089:00820000:1a90:fbff:25:0
 Sky Sport
 p:SkyItalia,c:050001
@@ -26908,7 +26896,7 @@ EBU 3 ENC
 p:CM5000,c:050001
 0001:00822b32:4321:00eb:25:0
 IMG 1 EU
-p:Eurovision Services
+p:Eurovision Services,c:050001
 1f55:00640000:0001:0010:2:0
 61 BFBS Ops
 p:BFBS
@@ -27274,7 +27262,7 @@ SISAL 4
 p:SISAL,c:050001
 073a:005a0000:0001:0064:1:0
 SISAL 5
-p:sisal,c:050001
+p:sisal
 074e:005a0000:0001:0064:1:0
 Italy Service 3
 p:
@@ -27289,7 +27277,7 @@ Carrefour Market
 p:M-Three satcom
 0744:005a0000:0001:0064:22:0
 Euronews
-p:,c:050001
+p:
 0780:005a0000:0001:0064:22:0
 AMC Ukr
 p:AMC Networks Int CE
@@ -27433,7 +27421,7 @@ Fix & Foxi
 p:M7 Group,c:050001
 0205:005a0000:2134:009c:25:0
 MyZen TV HD International
-p:M7 Group,c:050001
+p:M7 Group
 0206:005a0000:2134:009c:25:0
 Museum TV HD International
 p:M7 Group
@@ -27457,7 +27445,7 @@ TRACE SPORTS INTER HD
 p:TRACE,c:050001
 000f:005a0000:170c:009e:1:0
 TRACE URBAN INTER HD
-p:TRACE
+p:TRACE,c:050001
 0018:005a0000:170c:009e:1:0
 RTB Radio
 p:SBT
@@ -27508,10 +27496,10 @@ Sembach Afternoon Radio
 p:AFN
 0017:005a0000:170c:009e:22:0
 RTB TV
-p:
+p:,c:050001
 0019:005a0000:170c:009e:22:0
 RTI1
-p:
+p:,c:050001
 001e:005a0000:170c:009e:22:0
 Tele Sahel
 p:
@@ -27616,13 +27604,13 @@ ORTM
 p:GLOBECAST
 00ca:005a0000:19c8:009e:25:0
 M6
-p:GLOBECAST,c:050001
+p:GLOBECAST
 00cc:005a0000:19c8:009e:25:0
 6TER
-p:GLOBECAST,c:050001
+p:GLOBECAST
 00cd:005a0000:19c8:009e:25:0
 W9
-p:GLOBECAST,c:050001
+p:GLOBECAST
 046f:005a0000:1af4:009e:1:0
 Diva Romania
 p:Arqiva
@@ -27652,7 +27640,7 @@ NTDTV
 p:ARQIVA,c:050001
 0479:005a0000:1af4:009e:25:0
 E! Entertainment Europe
-p:Arqiva
+p:Arqiva,c:050001
 0362:005a0000:c35a:009e:2:0
 TRT tamil
 p:iKO Media Group
@@ -27667,13 +27655,13 @@ TIN - The Israeli Network - new
 p:iKO Media Group,c:050001
 170c:005a0000:c3aa:009e:25:0
 TLC Pan Regional HD
-p:Warner Bros. Discovery,c:050001
+p:Warner Bros. Discovery
 1518:005a0000:c3aa:009e:25:0
 Animal Planet Europe HD
 p:Warner Bros. Discovery,c:050001
 1644:005a0000:c3aa:009e:25:0
 Science Europe HD
-p:Warner Bros. Discovery,c:050001
+p:Warner Bros. Discovery
 1450:005a0000:c3aa:009e:25:0
 TLC Balkans HD
 p:Warner Bros. Discovery,c:050001
@@ -27685,7 +27673,7 @@ Travel EMEA HD
 p:Warner Bros. Discovery,c:050001
 16a8:005a0000:c3aa:009e:25:0
 Food Network EMEA HD
-p:Warner Bros. Discovery,c:050001
+p:Warner Bros. Discovery
 14b4:005a0000:c3aa:009e:25:0
 Discovery Central Europe HD
 p:Warner Bros. Discovery,c:050001
@@ -28129,7 +28117,7 @@ Radio Margherita Piu'
 p:
 1c2a:005a0000:0384:0110:1:0
 RADIOBRESCIA - La Leonessa
-p:
+p:,c:050001
 1c00:005a0000:0384:0110:22:0
 SICILIA 242
 p:,c:050001
@@ -28141,19 +28129,19 @@ PRIMAFREE170
 p:,c:050001
 1c04:005a0000:0384:0110:22:0
 FASCINO TV
-p:
+p:,c:050001
 1c05:005a0000:0384:0110:22:0
 PRIMASET
-p:
+p:,c:050001
 1c06:005a0000:0384:0110:22:0
 Canale 165
-p:
+p:,c:050001
 1c07:005a0000:0384:0110:22:0
 Tesory Channel
-p:
+p:,c:050001
 1c08:005a0000:0384:0110:22:0
 Maria Vision
-p:
+p:,c:050001
 1c09:005a0000:0384:0110:22:0
 Teleshopping
 p:
@@ -28321,7 +28309,7 @@ Boing Plus
 p:Mediaset
 084c:005a0000:0389:0110:25:0
 Boing HD
-p:Mediaset,c:050001
+p:Mediaset
 084d:005a0000:0389:0110:25:0
 Cartoonito HD
 p:Mediaset
@@ -28375,7 +28363,7 @@ Italia1 HD
 p:Mediaset
 0bbc:005a0000:03a2:0110:25:0
 Rete4 HD
-p:Mediaset,c:050001
+p:Mediaset,c:050001,c:130483
 0bbd:005a0000:03a2:0110:25:0
 Canale5 HD
 p:Mediaset,c:050001
@@ -28393,7 +28381,7 @@ Mediaset Extra HD
 p:Mediaset
 0bef:005a0000:03a2:0110:25:0
 Mediaset Extra HD
-p:Mediaset,c:050001
+p:Mediaset
 0c80:005a0000:03a2:0110:31:0
 Test HEVC Main10
 p:Mediaset
@@ -28459,16 +28447,16 @@ ARTE ITALIA 124
 p:,c:050001
 0bbb:005a0000:0107:217c:22:0
 ARTE ITALIA 125
-p:,c:050001
+p:
 0bbc:005a0000:0107:217c:22:0
 ITALIA 126
 p:,c:050001
 0bbd:005a0000:0107:217c:22:0
 ITALIA 127
-p:,c:050001
+p:
 0bbe:005a0000:0107:217c:22:0
 ITALIA 135
-p:,c:050001
+p:
 0bbf:005a0000:0107:217c:22:0
 ITALIA 134
 p:
@@ -28558,7 +28546,7 @@ Onda Novara Tv
 p:Global
 03f9:005a0000:10e1:217c:25:0
 RBE-TV
-p:RBE,c:050001
+p:RBE
 0709:005a0000:18e1:217c:1:0
 RETE 7 HD
 p:RETE 7 HD,c:050001
@@ -28597,7 +28585,7 @@ TSN
 p:TSN
 07d9:005a0000:20e1:217c:1:0
 TI RICORDI TV
-p:Intec
+p:Intec,c:050001,c:1506f5
 07da:005a0000:20e1:217c:1:0
 SUPERTV
 p:SUPERTV
@@ -28635,7 +28623,7 @@ p:EI-TOWERS
 PIU VALLI TV
 p:PIU VALLI TV
 07dc:005a0000:20e1:217c:25:0
-TELECOLOR HD.
+TELECOLOR HD
 p:Telecolor
 07df:005a0000:20e1:217c:25:0
 RADIO BRUNO Lombardia
@@ -28660,7 +28648,7 @@ TRENTINO TV
 p:,c:050001
 0af2:005a0000:28e1:217c:25:0
 RTTR
-p:OPIM-BK,c:050001
+p:RTTR OPIM TRENTO,c:050001
 0af3:005a0000:28e1:217c:25:0
 Telepace Trento
 p:Telepace_Trento
@@ -28725,7 +28713,7 @@ p:Canale Italia
 VALENZA TV
 p:VALENZA TV
 0fa8:005a0000:40e1:217c:25:0
-TELECOLOR.
+TELECOLOR
 p:TELECOLOR
 0fac:005a0000:40e1:217c:25:0
 RETE 7 HD
@@ -28735,7 +28723,7 @@ TRC Modena
 p:Intecgroup,c:050001
 12c2:005a0000:48e1:217c:1:0
 TRC Bologna
-p:Intecgroup
+p:Intecgroup,c:050001
 12c3:005a0000:48e1:217c:1:0
 Telereggio
 p:M-Three
@@ -28771,7 +28759,7 @@ TELESTENSE GOLD
 p:RETE 8
 12ca:005a0000:48e1:217c:22:0
 Teletricolore
-p:Global,c:050001
+p:Global
 12c5:005a0000:48e1:217c:25:0
 TV QUI HD
 p:TV QUI HD
@@ -28801,7 +28789,7 @@ C3T
 p:C3T
 139b:005a0000:50e1:217c:22:0
 RADIO BRUNO Toscana
-p:RADIO BRUNO,c:050001
+p:RADIO BRUNO
 138b:005a0000:50e1:217c:25:0
 NOItv
 p:NOITV
@@ -28873,7 +28861,7 @@ Teleuniverso HD
 p:Teleuniverso
 1a94:005a0000:68e1:217c:1:0
 LAZIO TV
-p:GOLDTV
+p:GOLDTV,c:050001
 1a95:005a0000:68e1:217c:1:0
 Radio Roma News
 p:Amici Network
@@ -28951,7 +28939,7 @@ TVSEI
 p:Telemolise
 1b5d:005a0000:70e1:217c:25:0
 TELEMAX
-p:AjV-Ottcast,c:050001
+p:AjV-Ottcast
 1b60:005a0000:70e1:217c:25:0
 TELEREGIONE
 p:TELEREGIONE
@@ -29140,7 +29128,7 @@ CANALE ITALIA
 p:Canale Italia
 1f61:005a0000:80e3:217c:1:0
 CANALE 58
-p:CANALE 58
+p:CANALE 58,c:050001
 1f63:005a0000:80e3:217c:1:0
 TDS
 p:TDS
@@ -29233,7 +29221,7 @@ RTC TELECALABRIA
 p:GLOBAL
 264c:005a0000:98e1:217c:25:0
 Calabria TV HD
-p:Calabria TV
+p:Calabria TV,c:050001
 264f:005a0000:98e1:217c:25:0
 Telespazio TV HD
 p:Telespazio TV HD
@@ -29248,13 +29236,13 @@ GS CHANNEL
 p:
 0bbc:005a0000:a802:217c:25:0
 Rete4 HD
-p:EIT,c:050001,c:151064
+p:EIT,c:050001,c:130483
 0bbe:005a0000:a802:217c:25:0
 Italia1 HD
-p:EIT,c:151064
+p:EIT
 0bcc:005a0000:a802:217c:25:0
 20Mediaset HD
-p:EIT,c:050001,c:151064
+p:EIT
 0320:00460000:0c07:0001:1:0
 IP/MAC NOTIFICATION
 p:Eutelsat
@@ -29269,7 +29257,7 @@ ColorBars
 p:EUTELSAT,c:050001
 0002:00460000:0ce4:007e:1:0
 AVA Max1 HD
-p:,c:050001
+p:,c:050001,c:1503fe
 0005:00460000:0ce4:007e:1:0
 Persiana HD
 p:,c:050001
@@ -29278,22 +29266,22 @@ Simaye Azadi HD
 p:,c:050001
 0008:00460000:0ce4:007e:1:0
 Iran National TV HD
-p:
+p:,c:050001
 0009:00460000:0ce4:007e:1:0
 Sat-7 Pars
-p:
+p:,c:050001
 000a:00460000:0ce4:007e:1:0
 Kalemeh TV
-p:
+p:,c:050001
 000c:00460000:0ce4:007e:1:0
 Persiana Global
-p:
+p:,c:050001
 000d:00460000:0ce4:007e:1:0
 Iran International HD
-p:
+p:,c:050001
 000e:00460000:0ce4:007e:1:0
 Nour TV
-p:
+p:,c:050001
 000f:00460000:0ce4:007e:1:0
 Setareh TV
 p:
@@ -29311,10 +29299,10 @@ Radio Payam
 p:M-Three satcom
 0002:00460000:0ce8:007e:1:0
 Kanal Yek HD
-p:,c:050001
+p:,c:050001,c:150016
 0003:00460000:0ce8:007e:1:0
 PARS TV
-p:
+p:,c:050001
 0004:00460000:0ce8:007e:1:0
 Kanal Yek SD
 p:
@@ -29329,16 +29317,16 @@ p:
 p:
 0009:00460000:0ce8:007e:1:0
 Iran International HD
-p:
+p:,c:050001
 000a:00460000:0ce8:007e:1:0
 4U TV HD
-p:
+p:,c:050001,c:150066
 000b:00460000:0ce8:007e:1:0
 Kanal Jadid HD
-p:
+p:,c:050001,c:150070
 000c:00460000:0ce8:007e:1:0
 ITN HD
-p:
+p:,c:050001,c:15007a
 0029:00460000:0ce8:007e:1:0
 MBC Persia
 p:MBC
@@ -29347,25 +29335,25 @@ Iran International
 p:
 0028:00460000:0ce8:007e:25:0
 VOA Persian TV
-p:
+p:,c:050001
 0001:00460000:1000:2000:1:0
 Shams tv
 p:Harmonic,c:050001
+0001:00462a0a:0001:ffff:1:0
+NHL Service-1
+p:Telstra,c:050001
+0002:00462a0a:0001:ffff:1:0
+NHL Service-2
+p:Telstra,c:050001
+0005:00462a0a:0001:ffff:1:0
+UFC Clean
+p:Telstra,c:050001
+0006:00462a0a:0001:ffff:1:0
+ESPN EMEA Service-6
+p:Telstra,c:050001
 0101:00462d5c:1000:2000:1:0
 satview
 p:Harmonic,c:050001
-0001:0046aa0a:0001:ffff:1:0
-NHL Service-1
-p:Telstra,c:050001
-0002:0046aa0a:0001:ffff:1:0
-NHL Service-2
-p:Telstra,c:050001
-0005:0046aa0a:0001:ffff:1:0
-NHL Service-5
-p:Telstra,c:050001
-0006:0046aa0a:0001:ffff:1:0
-ESPN EMEA Service-6
-p:Telstra,c:050001
 0001:0046ab4b:0001:ffff:1:0
 ITA209 cam2
 p:Service Provider,c:050001
@@ -38328,16 +38316,13 @@ p:Gulfsat
 Fox Drama
 p:Gulfsat
 0f46:0dc00000:0384:5000:22:0
-Cairo Plus Cinema
+7Besha Cinema
 p:Gulfsat
 0f50:0dc00000:0384:5000:22:0
-Cairo Plus Drama
+7Besha Drama
 p:Gulfsat
 0f5a:0dc00000:0384:5000:22:0
 West Elbalad Drama
-p:Gulfsat
-0f64:0dc00000:0384:5000:22:0
-Cairo Plus Alyoum
 p:Gulfsat
 0f6e:0dc00000:0384:5000:22:0
 MAJESTIC DRAMA
